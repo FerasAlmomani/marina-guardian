@@ -1,0 +1,2705 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "notes": "Reference water-quality values are typical summer surface conditions compiled from the listed sources; they are not live measurements. Live values come from the USGS Water Services Instantaneous Values API at runtime.",
+  "locations": [
+    {
+      "id": "chesapeake-bay",
+      "name": "Chesapeake Bay",
+      "region": "Maryland & Virginia, USA",
+      "type": "Estuary",
+      "lat": 38.6,
+      "lng": -76.4,
+      "nerrs": "Chesapeake Bay NERR (Maryland & Virginia)",
+      "summary": "The largest estuary in the United States: a 300 km drowned river valley where fresh water from six states mixes with the Atlantic. Summer 'dead zones' of low oxygen form in its deep channel.",
+      "usgs": {
+        "site": "01579550",
+        "label": "Susquehanna River near Darlington, MD",
+        "note": "The Susquehanna supplies about half of the Bay's fresh water, measured just upstream of the head of the Bay."
+      },
+      "reference": {
+        "temperature": 26,
+        "dissolvedOxygen": 6,
+        "salinity": 12,
+        "ph": 8,
+        "turbidity": 8,
+        "season": "summer surface, mid-Bay"
+      },
+      "species": [
+        {
+          "common": "Atlantic sturgeon",
+          "scientific": "Acipenser oxyrinchus oxyrinchus",
+          "iucn": null,
+          "esa": "Endangered",
+          "wiki": "Atlantic sturgeon",
+          "note": "Chesapeake Bay distinct population segment. Ship strikes in the shipping channels and historic overfishing for caviar.",
+          "help": "Report sturgeon sightings to the state natural resources agency; never keep one if hooked, release it quickly with the head in the water.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Atlantic_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg/330px-Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg"
+        },
+        {
+          "common": "Shortnose sturgeon",
+          "scientific": "Acipenser brevirostrum",
+          "iucn": "VU",
+          "esa": "Endangered",
+          "wiki": "Shortnose sturgeon",
+          "note": "Rare in the upper Bay; dams block spawning runs.",
+          "help": "Support fish-passage and dam-removal projects on Bay tributaries.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Shortnose_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Acipenser_brevirostrum_head.jpg/330px-Acipenser_brevirostrum_head.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Acipenser_brevirostrum_head.jpg"
+        },
+        {
+          "common": "Loggerhead sea turtle",
+          "scientific": "Caretta caretta",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "Loggerhead sea turtle",
+          "note": "Juveniles forage in the lower Bay every summer; vessel strikes and crab-pot entanglement.",
+          "help": "Slow down in the lower Bay, keep a lookout and report stranded turtles to the local stranding hotline.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/330px-Loggerhead_sea_turtle.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg"
+        }
+      ],
+      "recreation": [
+        "Check the state beach advisory before swimming, especially within 48 hours of heavy rain.",
+        "Stay out of submerged grass beds when wading or anchoring: they are nursery habitat for blue crabs and fish.",
+        "Use pump-out stations; never discharge boat sewage into the Bay.",
+        "Keep 50 yards from turtles and marine mammals and idle away if one surfaces near you."
+      ],
+      "origin": {
+        "title": "Six states drain into one bay",
+        "text": "Rain falling as far north as Cooperstown, New York, travels some 700 km down the Susquehanna before it reaches the Bay at Havre de Grace. Nitrogen and sediment picked up on the way fuel the summer algal blooms that drain the Bay's oxygen.",
+        "path": [
+          [
+            42.7,
+            -74.92
+          ],
+          [
+            42.1,
+            -75.91
+          ],
+          [
+            41.25,
+            -75.88
+          ],
+          [
+            40.27,
+            -76.88
+          ],
+          [
+            39.55,
+            -76.09
+          ],
+          [
+            39,
+            -76.35
+          ],
+          [
+            38.6,
+            -76.4
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Chesapeake Bay Maryland reserve",
+          "url": "https://coast.noaa.gov/nerrs/reserves/chesapeake-bay-md.html"
+        },
+        {
+          "label": "Chesapeake Bay Program: Dissolved oxygen",
+          "url": "https://www.chesapeakebay.net/issues/threats-to-the-bay/dead-zones"
+        },
+        {
+          "label": "USGS 01579550",
+          "url": "https://waterdata.usgs.gov/monitoring-location/01579550/"
+        }
+      ]
+    },
+    {
+      "id": "jug-bay",
+      "name": "Jug Bay, Patuxent River",
+      "region": "Maryland, USA",
+      "type": "Tidal freshwater marsh",
+      "lat": 38.78,
+      "lng": -76.71,
+      "nerrs": "Chesapeake Bay NERR, Maryland (Jug Bay component)",
+      "swmp": "cbmjb",
+      "summary": "A tidal freshwater marsh on the Patuxent River, one of the three components of the Maryland Chesapeake Bay reserve. Wild rice marshes, spatterdock and huge spring runs of herring and shad.",
+      "usgs": {
+        "site": "01594441",
+        "label": "Patuxent River at Governor Bridge Natural Area, MD",
+        "note": "Upstream of Jug Bay on the same river."
+      },
+      "reference": {
+        "temperature": 27,
+        "dissolvedOxygen": 7,
+        "salinity": 0.5,
+        "ph": 7.5,
+        "turbidity": 25,
+        "season": "summer surface"
+      },
+      "species": [
+        {
+          "common": "Atlantic sturgeon",
+          "scientific": "Acipenser oxyrinchus oxyrinchus",
+          "iucn": null,
+          "esa": "Endangered",
+          "wiki": "Atlantic sturgeon",
+          "note": "Historically spawned in Chesapeake tributaries like the Patuxent.",
+          "help": "Report sightings and support upstream habitat restoration.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Atlantic_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg/330px-Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg"
+        },
+        {
+          "common": "American eel",
+          "scientific": "Anguilla rostrata",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "American eel",
+          "note": "Born in the Sargasso Sea, it spends years growing in rivers like the Patuxent before swimming back to spawn; dams and culverts block its route.",
+          "help": "Volunteer with an eel-monitoring program and support fish ladders.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/American_eel",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg/330px-American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg"
+        },
+        {
+          "common": "Diamondback terrapin",
+          "scientific": "Malaclemys terrapin",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Diamondback terrapin",
+          "note": "Lives in the brackish lower Patuxent and nests on sandy shores; drowns in unmodified crab pots.",
+          "help": "Fit recreational crab pots with turtle excluder devices (BRDs) and give nesting females space in June and July.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Diamondback_terrapin",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Diamond_terrapin_turtle_reptile_malaclemys_terrapin.jpg/330px-Diamond_terrapin_turtle_reptile_malaclemys_terrapin.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Diamond_terrapin_turtle_reptile_malaclemys_terrapin.jpg"
+        }
+      ],
+      "recreation": [
+        "Paddle on a rising tide and avoid trampling marsh edges when launching.",
+        "Stay on boardwalks: wild rice and marsh plants are easily damaged.",
+        "Avoid swimming after storms when runoff raises bacteria levels.",
+        "Pack out fishing line; it entangles birds and turtles."
+      ],
+      "origin": {
+        "title": "From Maryland's piedmont to the Bay",
+        "text": "The Patuxent is the longest river entirely within Maryland. It rises near Mount Airy, flows through suburbs between Baltimore and Washington and reaches the Bay at Solomons, carrying whatever the land puts into it.",
+        "path": [
+          [
+            39.33,
+            -77.15
+          ],
+          [
+            39.15,
+            -76.92
+          ],
+          [
+            38.95,
+            -76.69
+          ],
+          [
+            38.78,
+            -76.71
+          ],
+          [
+            38.55,
+            -76.67
+          ],
+          [
+            38.32,
+            -76.45
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Chesapeake Bay Maryland reserve",
+          "url": "https://coast.noaa.gov/nerrs/reserves/chesapeake-bay-md.html"
+        },
+        {
+          "label": "NERRS CDMO (SWMP station cbmjb)",
+          "url": "https://cdmo.baruch.sc.edu/"
+        },
+        {
+          "label": "USGS 01594441",
+          "url": "https://waterdata.usgs.gov/monitoring-location/01594441/"
+        }
+      ]
+    },
+    {
+      "id": "outer-banks",
+      "name": "Albemarle–Pamlico Sound & Outer Banks",
+      "region": "North Carolina, USA",
+      "type": "Lagoon estuary",
+      "lat": 35.4,
+      "lng": -75.75,
+      "nerrs": "North Carolina NERR (Currituck Banks component)",
+      "summary": "Behind the Outer Banks lies the second-largest estuary system in the US. Just offshore, Cape Hatteras is where the warm Gulf Stream turns away from the coast toward Europe.",
+      "usgs": {
+        "site": "0208114150",
+        "label": "Roanoke River at NC 45 near Westover, NC",
+        "note": "The Roanoke is the largest river flowing into Albemarle Sound."
+      },
+      "reference": {
+        "temperature": 27,
+        "dissolvedOxygen": 7,
+        "salinity": 15,
+        "ph": 7.9,
+        "turbidity": 10,
+        "season": "summer surface, Pamlico Sound"
+      },
+      "species": [
+        {
+          "common": "North Atlantic right whale",
+          "scientific": "Eubalaena glacialis",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "North Atlantic right whale",
+          "note": "Fewer than 400 remain. Mothers and calves migrate past the Outer Banks each winter; ship strikes and fishing-gear entanglement are the main killers.",
+          "help": "Boaters must stay 500 yards away (federal law). Observe seasonal speed limits and report sightings to NOAA.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/North_Atlantic_right_whale",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/GRNMS_-_Right_Whales_%2831361234602%29.jpg/330px-GRNMS_-_Right_Whales_%2831361234602%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:GRNMS_-_Right_Whales_%2831361234602%29.jpg"
+        },
+        {
+          "common": "Loggerhead sea turtle",
+          "scientific": "Caretta caretta",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "Loggerhead sea turtle",
+          "note": "Nests on Outer Banks beaches from May to October.",
+          "help": "Turn off beach-facing lights at night, fill holes and flatten sandcastles, and never disturb marked nests.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/330px-Loggerhead_sea_turtle.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg"
+        },
+        {
+          "common": "Leatherback sea turtle",
+          "scientific": "Dermochelys coriacea",
+          "iucn": "VU",
+          "esa": "Endangered",
+          "wiki": "Leatherback sea turtle",
+          "note": "Feeds on jellyfish offshore and mistakes floating plastic bags for food.",
+          "help": "Skip balloon releases and keep plastic bags off the beach.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg/330px-Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg"
+        }
+      ],
+      "recreation": [
+        "Swim near lifeguards: rip currents off the Outer Banks are among the strongest on the East Coast.",
+        "Use designated beach access ramps so dune grasses survive.",
+        "Give nesting shorebirds and turtle nests a wide berth; respect closure signs.",
+        "Fish with circle hooks to reduce harm to turtles and released fish."
+      ],
+      "origin": {
+        "title": "The Gulf Stream brought it here",
+        "text": "Swimming off North Carolina? Much of that warm, blue water started in the Gulf of Mexico and the Caribbean, squeezed through the Florida Straits and raced north in the Gulf Stream at up to 2 m/s. At Cape Hatteras the current leaves the coast and carries its heat across the Atlantic toward Europe.",
+        "path": [
+          [
+            23.6,
+            -84.5
+          ],
+          [
+            24.2,
+            -81.8
+          ],
+          [
+            25.3,
+            -80
+          ],
+          [
+            27.5,
+            -79.9
+          ],
+          [
+            30,
+            -79.9
+          ],
+          [
+            32,
+            -79
+          ],
+          [
+            33.8,
+            -76.9
+          ],
+          [
+            35.25,
+            -75.2
+          ],
+          [
+            36.5,
+            -73.5
+          ],
+          [
+            38,
+            -70
+          ],
+          [
+            39.5,
+            -65
+          ],
+          [
+            41,
+            -57
+          ],
+          [
+            42.5,
+            -48
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: North Carolina reserve",
+          "url": "https://coast.noaa.gov/nerrs/reserves/north-carolina.html"
+        },
+        {
+          "label": "NOAA Ocean Service: The Gulf Stream",
+          "url": "https://oceanservice.noaa.gov/facts/gulfstream.html"
+        },
+        {
+          "label": "NOAA Fisheries: North Atlantic right whale",
+          "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale"
+        },
+        {
+          "label": "USGS 0208114150",
+          "url": "https://waterdata.usgs.gov/monitoring-location/0208114150/"
+        }
+      ]
+    },
+    {
+      "id": "north-inlet-winyah",
+      "name": "North Inlet – Winyah Bay",
+      "region": "South Carolina, USA",
+      "type": "Salt-marsh estuary",
+      "lat": 33.33,
+      "lng": -79.19,
+      "nerrs": "North Inlet–Winyah Bay NERR",
+      "swmp": "niwol",
+      "summary": "A rare pairing: North Inlet is a nearly pristine, ocean-dominated salt marsh, while neighbouring Winyah Bay receives the fourth-largest watershed on the US East Coast.",
+      "usgs": {
+        "site": "02110815",
+        "label": "Waccamaw River near Hagley Landing, SC",
+        "note": "The Waccamaw drains into Winyah Bay."
+      },
+      "reference": {
+        "temperature": 28,
+        "dissolvedOxygen": 5.5,
+        "salinity": 33,
+        "ph": 7.7,
+        "turbidity": 20,
+        "season": "summer, North Inlet"
+      },
+      "species": [
+        {
+          "common": "Shortnose sturgeon",
+          "scientific": "Acipenser brevirostrum",
+          "iucn": "VU",
+          "esa": "Endangered",
+          "wiki": "Shortnose sturgeon",
+          "note": "Uses the Winyah Bay rivers to spawn.",
+          "help": "Release incidentally caught sturgeon immediately and report it.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Shortnose_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Acipenser_brevirostrum_head.jpg/330px-Acipenser_brevirostrum_head.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Acipenser_brevirostrum_head.jpg"
+        },
+        {
+          "common": "Loggerhead sea turtle",
+          "scientific": "Caretta caretta",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "Loggerhead sea turtle",
+          "note": "South Carolina hosts thousands of loggerhead nests per year.",
+          "help": "Lights out on the beach in nesting season; join a local turtle patrol.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/330px-Loggerhead_sea_turtle.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg"
+        },
+        {
+          "common": "West Indian manatee",
+          "scientific": "Trichechus manatus",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "West Indian manatee",
+          "note": "Summer visitor to South Carolina creeks.",
+          "help": "Do not feed or give water to manatees; report sightings to state wildlife officials.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/West_Indian_manatee",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/330px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+        }
+      ],
+      "recreation": [
+        "North Inlet is a research reserve: follow posted rules and do not move or take research equipment.",
+        "Kayak at mid-to-high tide to avoid stranding on oyster beds, which cut feet and are protected habitat.",
+        "Watch for dolphins strand-feeding on mud banks: observe from a distance and never approach.",
+        "Rinse gear before moving between waters to avoid spreading invasive species."
+      ],
+      "origin": {
+        "title": "Blackwater from the Carolina swamps",
+        "text": "The tea-coloured Waccamaw River begins at Lake Waccamaw in North Carolina and winds through cypress swamps before meeting the Pee Dee and Sampit rivers in Winyah Bay. North Inlet, by contrast, is flushed twice a day by the Atlantic tide.",
+        "path": [
+          [
+            34.29,
+            -78.52
+          ],
+          [
+            34.05,
+            -78.8
+          ],
+          [
+            33.84,
+            -79.05
+          ],
+          [
+            33.55,
+            -79.12
+          ],
+          [
+            33.37,
+            -79.25
+          ],
+          [
+            33.22,
+            -79.19
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: North Inlet–Winyah Bay",
+          "url": "https://coast.noaa.gov/nerrs/reserves/north-inlet-winyah-bay.html"
+        },
+        {
+          "label": "NERRS CDMO (SWMP station niwol)",
+          "url": "https://cdmo.baruch.sc.edu/"
+        },
+        {
+          "label": "USGS 02110815",
+          "url": "https://waterdata.usgs.gov/monitoring-location/02110815/"
+        }
+      ]
+    },
+    {
+      "id": "apalachicola",
+      "name": "Apalachicola Bay",
+      "region": "Florida, USA",
+      "type": "Bar-built estuary",
+      "lat": 29.7,
+      "lng": -84.95,
+      "nerrs": "Apalachicola NERR",
+      "swmp": "apacp",
+      "summary": "Once the source of roughly 90% of Florida's oysters. Reduced river flow and drought led to the collapse of the wild oyster fishery, and wild harvest was closed from 2020 to 2025 to let the reefs recover.",
+      "usgs": {
+        "site": "02359170",
+        "label": "Apalachicola River near Sumatra, FL",
+        "note": "Lower Apalachicola River, the Bay's main freshwater input."
+      },
+      "reference": {
+        "temperature": 29,
+        "dissolvedOxygen": 6,
+        "salinity": 20,
+        "ph": 8,
+        "turbidity": 15,
+        "season": "summer, Cat Point"
+      },
+      "species": [
+        {
+          "common": "Gulf sturgeon",
+          "scientific": "Acipenser oxyrinchus desotoi",
+          "iucn": null,
+          "esa": "Threatened",
+          "wiki": "Gulf sturgeon",
+          "note": "Migrates up the Apalachicola to spawn; Jim Woodruff Dam blocks access to most historic habitat.",
+          "help": "Sturgeon can leap from the water in summer: boat slowly in the river and report collisions.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Gulf_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Acipenser_oxyrinchus_desotoi-2.jpg/330px-Acipenser_oxyrinchus_desotoi-2.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Acipenser_oxyrinchus_desotoi-2.jpg"
+        },
+        {
+          "common": "Kemp's ridley sea turtle",
+          "scientific": "Lepidochelys kempii",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Kemp's ridley sea turtle",
+          "note": "The world's most endangered sea turtle forages in the Bay's seagrass.",
+          "help": "If you hook a turtle, call the Florida wildlife hotline instead of cutting the line.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Kemp's_ridley_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Lepidochelys_kempii.jpg/330px-Lepidochelys_kempii.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Lepidochelys_kempii.jpg"
+        },
+        {
+          "common": "West Indian manatee",
+          "scientific": "Trichechus manatus",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "West Indian manatee",
+          "note": "Boat strikes and seagrass loss.",
+          "help": "Obey manatee speed zones and wear polarized glasses to spot them.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/West_Indian_manatee",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/330px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+        }
+      ],
+      "recreation": [
+        "Check current FWC rules before harvesting: wild oyster reefs are still recovering, so farmed oysters from licensed growers are the safer choice.",
+        "Avoid propeller scarring in shallow seagrass: trim up or pole across flats.",
+        "Check Florida Healthy Beaches advisories before swimming.",
+        "Stay on marked trails in the reserve's uplands and marshes."
+      ],
+      "origin": {
+        "title": "Atlanta's rain, Florida's oysters",
+        "text": "The Bay's fresh water starts in the north Georgia mountains as the Chattahoochee River, flows past Atlanta (which draws its drinking water from it), joins the Flint at Lake Seminole and becomes the Apalachicola. How much water upstream users take decides how salty, and how healthy for oysters, the Bay becomes.",
+        "path": [
+          [
+            34.75,
+            -83.8
+          ],
+          [
+            33.8,
+            -84.45
+          ],
+          [
+            32.46,
+            -84.99
+          ],
+          [
+            31.6,
+            -85.05
+          ],
+          [
+            30.71,
+            -84.86
+          ],
+          [
+            30.2,
+            -85
+          ],
+          [
+            29.72,
+            -84.98
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Apalachicola",
+          "url": "https://coast.noaa.gov/nerrs/reserves/apalachicola-bay.html"
+        },
+        {
+          "label": "NERRS CDMO (SWMP station apacp)",
+          "url": "https://cdmo.baruch.sc.edu/"
+        },
+        {
+          "label": "FWC: Apalachicola Bay oyster harvest closure",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/oysters/"
+        },
+        {
+          "label": "USGS 02359170",
+          "url": "https://waterdata.usgs.gov/monitoring-location/02359170/"
+        }
+      ]
+    },
+    {
+      "id": "rookery-bay",
+      "name": "Rookery Bay & Ten Thousand Islands",
+      "region": "Florida, USA",
+      "type": "Mangrove estuary",
+      "lat": 25.95,
+      "lng": -81.62,
+      "nerrs": "Rookery Bay NERR",
+      "swmp": "rkbmb",
+      "summary": "110,000 acres of mangrove forest, seagrass and islands at the western edge of the Everglades: nursery grounds for the critically endangered smalltooth sawfish.",
+      "usgs": {
+        "site": "255432081303900",
+        "label": "Faka-Union River near the mouth, FL",
+        "note": "Inside the Ten Thousand Islands portion of the reserve."
+      },
+      "reference": {
+        "temperature": 30,
+        "dissolvedOxygen": 5,
+        "salinity": 32,
+        "ph": 7.9,
+        "turbidity": 8,
+        "season": "summer, Middle Blackwater River"
+      },
+      "species": [
+        {
+          "common": "Smalltooth sawfish",
+          "scientific": "Pristis pectinata",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Smalltooth sawfish",
+          "note": "Southwest Florida is the last US stronghold; juveniles shelter among mangrove roots.",
+          "help": "Never target sawfish. If hooked, keep it in the water, cut the line as close to the hook as possible and report the encounter.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Smalltooth_sawfish",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Pristis_pectinata_SI.jpg/330px-Pristis_pectinata_SI.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Pristis_pectinata_SI.jpg"
+        },
+        {
+          "common": "American crocodile",
+          "scientific": "Crocodylus acutus",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "American crocodile",
+          "note": "Shy and rarely seen; habitat loss to coastal development.",
+          "help": "Keep your distance and never feed crocodilians, which is illegal in Florida.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/American_crocodile",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Crocodylus_acutus_mexico_02-edit1.jpg/330px-Crocodylus_acutus_mexico_02-edit1.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Crocodylus_acutus_mexico_02-edit1.jpg"
+        },
+        {
+          "common": "West Indian manatee",
+          "scientific": "Trichechus manatus",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "West Indian manatee",
+          "note": "Shelters in warm creeks in winter.",
+          "help": "Look, but don't touch: harassing manatees is a federal offence.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/West_Indian_manatee",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/330px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+        }
+      ],
+      "recreation": [
+        "Paddle quietly near rookery islands and stay at least 100 ft away from nesting birds.",
+        "Use the reserve's marked paddling trails; mangrove tunnels are easy to get lost in.",
+        "Fish with barbless or circle hooks and handle released fish with wet hands.",
+        "Use reef-safe sunscreen without oxybenzone."
+      ],
+      "origin": {
+        "title": "Sheet-flow from the Everglades",
+        "text": "Fresh water here once arrived as a slow, shallow 'river of grass' flowing south from Lake Okeechobee. Canals now cut that flow, so restoration projects are re-spreading water across the land to bring back the natural mix of salt and fresh.",
+        "path": [
+          [
+            26.95,
+            -80.8
+          ],
+          [
+            26.55,
+            -81.05
+          ],
+          [
+            26.25,
+            -81.35
+          ],
+          [
+            26.05,
+            -81.52
+          ],
+          [
+            25.95,
+            -81.62
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Rookery Bay",
+          "url": "https://coast.noaa.gov/nerrs/reserves/rookery-bay.html"
+        },
+        {
+          "label": "NOAA Fisheries: Smalltooth sawfish",
+          "url": "https://www.fisheries.noaa.gov/species/smalltooth-sawfish"
+        },
+        {
+          "label": "USGS 255432081303900",
+          "url": "https://waterdata.usgs.gov/monitoring-location/255432081303900/"
+        }
+      ]
+    },
+    {
+      "id": "tampa-bay",
+      "name": "Tampa Bay",
+      "region": "Florida, USA",
+      "type": "Estuary",
+      "lat": 27.76,
+      "lng": -82.55,
+      "nerrs": null,
+      "summary": "Florida's largest open-water estuary and a celebrated comeback story: nitrogen cuts brought seagrass back from the brink, although red tides and a 2021 wastewater release show how fragile the recovery is.",
+      "usgs": {
+        "site": "02301721",
+        "label": "Alafia River at Gibsonton, FL",
+        "note": "Tidal river mouth on the east side of the Bay."
+      },
+      "reference": {
+        "temperature": 30,
+        "dissolvedOxygen": 6.2,
+        "salinity": 27,
+        "ph": 8.1,
+        "turbidity": 4,
+        "season": "summer, mid-Bay"
+      },
+      "species": [
+        {
+          "common": "West Indian manatee",
+          "scientific": "Trichechus manatus",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "West Indian manatee",
+          "note": "Hundreds gather at warm-water power-plant outflows in winter.",
+          "help": "Watch from the public viewing centres instead of approaching by boat.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/West_Indian_manatee",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/330px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+        },
+        {
+          "common": "Smalltooth sawfish",
+          "scientific": "Pristis pectinata",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Smalltooth sawfish",
+          "note": "Occasionally recorded in the Bay's rivers.",
+          "help": "Report any sighting; photos help researchers track recovery.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Smalltooth_sawfish",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Pristis_pectinata_SI.jpg/330px-Pristis_pectinata_SI.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Pristis_pectinata_SI.jpg"
+        },
+        {
+          "common": "Loggerhead sea turtle",
+          "scientific": "Caretta caretta",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "Loggerhead sea turtle",
+          "note": "Nests on Gulf beaches near the Bay mouth.",
+          "help": "Lights out, leave no beach furniture overnight in nesting season.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/330px-Loggerhead_sea_turtle.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg"
+        }
+      ],
+      "recreation": [
+        "Check red-tide status before going: Karenia brevis blooms irritate eyes and lungs.",
+        "Keep boats in marked channels to protect recovering seagrass.",
+        "Fertilize lawns sparingly; local summer fertilizer bans protect the Bay.",
+        "Pick up monofilament line; recycling bins sit at most boat ramps."
+      ],
+      "origin": {
+        "title": "Rivers from the Green Swamp",
+        "text": "The Hillsborough River rises in the Green Swamp of central Florida, an area that also recharges the Floridan aquifer. Together with the Alafia, Little Manatee and Manatee rivers it feeds the Bay, which exchanges water with the Gulf through a single wide mouth.",
+        "path": [
+          [
+            28.32,
+            -82.02
+          ],
+          [
+            28.17,
+            -82.24
+          ],
+          [
+            28.05,
+            -82.36
+          ],
+          [
+            27.95,
+            -82.46
+          ],
+          [
+            27.76,
+            -82.55
+          ],
+          [
+            27.6,
+            -82.72
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "Tampa Bay Estuary Program",
+          "url": "https://tbep.org/"
+        },
+        {
+          "label": "USGS 02301721",
+          "url": "https://waterdata.usgs.gov/monitoring-location/02301721/"
+        }
+      ]
+    },
+    {
+      "id": "elkhorn-slough",
+      "name": "Elkhorn Slough",
+      "region": "California, USA",
+      "type": "Tidal wetland",
+      "lat": 36.81,
+      "lng": -121.76,
+      "nerrs": "Elkhorn Slough NERR",
+      "swmp": "elkvm",
+      "summary": "California's second-largest tidal salt marsh, opening onto Monterey Bay at Moss Landing. Sea otters returned here on their own and now help the eelgrass recover by eating the crabs that eat grass-cleaning sea slugs.",
+      "usgs": null,
+      "reference": {
+        "temperature": 18,
+        "dissolvedOxygen": 7,
+        "salinity": 33,
+        "ph": 7.9,
+        "turbidity": 10,
+        "season": "summer, Vierra Mouth"
+      },
+      "species": [
+        {
+          "common": "Southern sea otter",
+          "scientific": "Enhydra lutris nereis",
+          "iucn": "EN",
+          "esa": "Threatened",
+          "wiki": "Southern sea otter",
+          "note": "About 3,000 remain; the slough is home to over 100 of them.",
+          "help": "Stay at least 60 ft (5 kayak lengths) away. If an otter looks at you, you are too close.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Sea_otter",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg/330px-Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg"
+        },
+        {
+          "common": "Steelhead (Central California Coast)",
+          "scientific": "Oncorhynchus mykiss",
+          "iucn": null,
+          "esa": "Threatened",
+          "wiki": "Rainbow trout",
+          "note": "This ocean-going rainbow trout population is federally threatened; it depends on clean coastal creeks.",
+          "help": "Support creek restoration and avoid using pesticides near streams.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Rainbow_trout",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg/330px-Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg"
+        },
+        {
+          "common": "Santa Cruz long-toed salamander",
+          "scientific": "Ambystoma macrodactylum croceum",
+          "iucn": null,
+          "esa": "Endangered",
+          "wiki": "Santa Cruz long-toed salamander",
+          "note": "Lives only around a handful of ponds near the slough.",
+          "help": "Drive carefully on wet winter nights when salamanders cross roads to breed.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Santa_Cruz_long-toed_salamander",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ambystoma_macrodactylum_croceum.jpg/330px-Ambystoma_macrodactylum_croceum.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Ambystoma_macrodactylum_croceum.jpg"
+        }
+      ],
+      "recreation": [
+        "Follow the NOAA guideline of staying 60 ft from otters and seals hauled out on banks.",
+        "Kayak with the tide: currents at the slough mouth are strong.",
+        "Do not land on marsh banks; they erode easily.",
+        "Bring binoculars instead of getting closer."
+      ],
+      "origin": {
+        "title": "Upwelled water from the deep canyon",
+        "text": "Directly offshore lies the Monterey Submarine Canyon, deeper than the Grand Canyon. Spring winds drive the California Current south and pull cold, nutrient-rich water up from the canyon, and the tides push it into the slough twice a day.",
+        "path": [
+          [
+            48,
+            -128.5
+          ],
+          [
+            44,
+            -127
+          ],
+          [
+            40.5,
+            -125.5
+          ],
+          [
+            37.8,
+            -123.8
+          ],
+          [
+            36.9,
+            -122.4
+          ],
+          [
+            36.81,
+            -121.79
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Elkhorn Slough",
+          "url": "https://coast.noaa.gov/nerrs/reserves/elkhorn-slough.html"
+        },
+        {
+          "label": "NERRS CDMO (SWMP station elkvm)",
+          "url": "https://cdmo.baruch.sc.edu/"
+        },
+        {
+          "label": "Elkhorn Slough Foundation: Sea otters",
+          "url": "https://www.elkhornslough.org/"
+        }
+      ]
+    },
+    {
+      "id": "san-francisco-bay",
+      "name": "San Francisco Bay",
+      "region": "California, USA",
+      "type": "Estuary",
+      "lat": 37.8,
+      "lng": -122.35,
+      "nerrs": "San Francisco Bay NERR (China Camp & Rush Ranch)",
+      "summary": "The largest estuary on the Pacific coast of the Americas, fed by rivers that drain about 40% of California. About 90% of its historic tidal marsh has been lost.",
+      "usgs": {
+        "site": "374938122251801",
+        "label": "San Francisco Bay at NE shore of Alcatraz Island, CA",
+        "note": "Central Bay, close to the Golden Gate."
+      },
+      "reference": {
+        "temperature": 18,
+        "dissolvedOxygen": 7.5,
+        "salinity": 25,
+        "ph": 7.9,
+        "turbidity": 30,
+        "season": "summer, Central Bay"
+      },
+      "species": [
+        {
+          "common": "Delta smelt",
+          "scientific": "Hypomesus transpacificus",
+          "iucn": "CR",
+          "esa": "Threatened",
+          "wiki": "Delta smelt",
+          "note": "Found only in the Bay–Delta; nearly absent from recent surveys.",
+          "help": "Save water at home: every litre not pumped from the Delta helps keep fresh water flowing to the smelt.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Delta_smelt",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Hypomesus_transpacificus.jpg/330px-Hypomesus_transpacificus.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Hypomesus_transpacificus.jpg"
+        },
+        {
+          "common": "Longfin smelt",
+          "scientific": "Spirinchus thaleichthys",
+          "iucn": null,
+          "esa": "Endangered",
+          "wiki": "Longfin smelt",
+          "note": "The Bay–Delta population was listed as endangered in 2024.",
+          "help": "Support freshwater-flow protections for the estuary.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Longfin_smelt",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Spirinchus_thaleichthys.jpeg/330px-Spirinchus_thaleichthys.jpeg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Spirinchus_thaleichthys.jpeg"
+        },
+        {
+          "common": "Ridgway's rail",
+          "scientific": "Rallus obsoletus",
+          "iucn": "NT",
+          "esa": "Endangered",
+          "wiki": "Ridgway's rail",
+          "note": "A secretive marsh bird that nests only in tidal marsh.",
+          "help": "Keep dogs leashed near marshes and stay on levee trails.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Ridgway's_rail",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Ridgway%27s_Rail_%2824515510911%29.jpg/330px-Ridgway%27s_Rail_%2824515510911%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Ridgway%27s_Rail_%2824515510911%29.jpg"
+        }
+      ],
+      "recreation": [
+        "Cold water (often under 16°C) causes cold shock: swim with a group and a visible cap.",
+        "Watch for ferries and ships; the shipping lanes are no place for swimmers or kayaks.",
+        "Keep 50 yards from harbour seals at haul-outs, as NOAA marine-wildlife guidelines advise.",
+        "Check Bay beach water-quality grades before swimming."
+      ],
+      "origin": {
+        "title": "Sierra snowmelt",
+        "text": "Most of the Bay's fresh water starts as snow in the Sierra Nevada and Mount Shasta, flows down the Sacramento and San Joaquin rivers and through the Delta, then meets cold Pacific water pushing in through the Golden Gate.",
+        "path": [
+          [
+            41.31,
+            -122.31
+          ],
+          [
+            40.58,
+            -122.39
+          ],
+          [
+            39.73,
+            -121.85
+          ],
+          [
+            38.58,
+            -121.5
+          ],
+          [
+            38.05,
+            -121.8
+          ],
+          [
+            38.06,
+            -122.23
+          ],
+          [
+            37.81,
+            -122.48
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: San Francisco Bay",
+          "url": "https://coast.noaa.gov/nerrs/reserves/san-francisco-bay.html"
+        },
+        {
+          "label": "USFWS: Longfin smelt listing",
+          "url": "https://www.fws.gov/species/longfin-smelt-spirinchus-thaleichthys"
+        },
+        {
+          "label": "USGS 374938122251801",
+          "url": "https://waterdata.usgs.gov/monitoring-location/374938122251801/"
+        }
+      ]
+    },
+    {
+      "id": "padilla-bay",
+      "name": "Padilla Bay",
+      "region": "Washington, USA",
+      "type": "Eelgrass estuary",
+      "lat": 48.5,
+      "lng": -122.52,
+      "nerrs": "Padilla Bay NERR",
+      "swmp": "padbp",
+      "summary": "One of the largest continuous eelgrass meadows on the Pacific coast, at the eastern edge of the Salish Sea. Its shallow flats drain almost entirely at low tide.",
+      "usgs": {
+        "site": "12200500",
+        "label": "Skagit River near Mount Vernon, WA",
+        "note": "The Skagit once flowed into Padilla Bay and still dominates the area's fresh water."
+      },
+      "reference": {
+        "temperature": 15,
+        "dissolvedOxygen": 8.5,
+        "salinity": 28,
+        "ph": 8,
+        "turbidity": 5,
+        "season": "summer, Bayview Channel"
+      },
+      "species": [
+        {
+          "common": "Southern Resident killer whale",
+          "scientific": "Orcinus orca",
+          "iucn": "DD",
+          "esa": "Endangered",
+          "wiki": "Southern resident orcas",
+          "note": "Roughly 75 whales in three pods; starved of Chinook salmon and disturbed by vessel noise.",
+          "help": "Washington law requires boats to stay 1,000 yards away. Choose 'Whale Wise' tour operators.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Southern_resident_orcas",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Post0055_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Post0055_-_Flickr_-_NOAA_Photo_Library.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Post0055_-_Flickr_-_NOAA_Photo_Library.jpg"
+        },
+        {
+          "common": "Chinook salmon (Puget Sound)",
+          "scientific": "Oncorhynchus tshawytscha",
+          "iucn": null,
+          "esa": "Threatened",
+          "wiki": "Chinook salmon",
+          "note": "Juveniles shelter and feed in eelgrass on their way to sea.",
+          "help": "Avoid anchoring in eelgrass and support salmon-habitat restoration on the Skagit.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Chinook_salmon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Chinook_Salmon_Adult_Male.jpg/330px-Chinook_Salmon_Adult_Male.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Chinook_Salmon_Adult_Male.jpg"
+        },
+        {
+          "common": "Marbled murrelet",
+          "scientific": "Brachyramphus marmoratus",
+          "iucn": "EN",
+          "esa": "Threatened",
+          "wiki": "Marbled murrelet",
+          "note": "A seabird that feeds at sea but nests in old-growth forest.",
+          "help": "Slow down around rafts of seabirds so they don't have to dive or flee.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Marbled_murrelet",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Marbled_murrelet.jpg/330px-Marbled_murrelet.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Marbled_murrelet.jpg"
+        }
+      ],
+      "recreation": [
+        "Mudflats are huge at low tide: check tide tables so you don't get stranded.",
+        "Walk on sand or gravel, not eelgrass, when exploring the flats.",
+        "Shellfish harvest requires a licence and a check of biotoxin closures.",
+        "Give hauled-out harbour seal pups space; mothers will return if you leave."
+      ],
+      "origin": {
+        "title": "Glaciers to eelgrass",
+        "text": "The Skagit River starts in the North Cascades of British Columbia and Washington, fed by hundreds of glaciers. Salt water arrives from the Pacific through the Strait of Juan de Fuca.",
+        "path": [
+          [
+            49.1,
+            -121.05
+          ],
+          [
+            48.73,
+            -121.07
+          ],
+          [
+            48.53,
+            -121.44
+          ],
+          [
+            48.48,
+            -121.9
+          ],
+          [
+            48.42,
+            -122.33
+          ],
+          [
+            48.5,
+            -122.52
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Padilla Bay",
+          "url": "https://coast.noaa.gov/nerrs/reserves/padilla-bay.html"
+        },
+        {
+          "label": "NERRS CDMO (SWMP station padbp)",
+          "url": "https://cdmo.baruch.sc.edu/"
+        },
+        {
+          "label": "Be Whale Wise guidelines",
+          "url": "https://www.bewhalewise.org/"
+        },
+        {
+          "label": "USGS 12200500",
+          "url": "https://waterdata.usgs.gov/monitoring-location/12200500/"
+        }
+      ]
+    },
+    {
+      "id": "kachemak-bay",
+      "name": "Kachemak Bay",
+      "region": "Alaska, USA",
+      "type": "Glacial fjord estuary",
+      "lat": 59.6,
+      "lng": -151.4,
+      "nerrs": "Kachemak Bay NERR",
+      "swmp": "kachd",
+      "summary": "A cold, productive bay off Cook Inlet, fed by glaciers and huge tides of up to 8 m. Home to sea otters, seabird colonies and wintering sea ducks.",
+      "usgs": {
+        "site": "15239070",
+        "label": "Bradley River near tidewater near Homer, AK",
+        "note": "Glacial river at the head of Kachemak Bay."
+      },
+      "reference": {
+        "temperature": 11,
+        "dissolvedOxygen": 10,
+        "salinity": 30,
+        "ph": 8,
+        "turbidity": 5,
+        "season": "summer, Homer harbour"
+      },
+      "species": [
+        {
+          "common": "Cook Inlet beluga whale",
+          "scientific": "Delphinapterus leucas",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Beluga whale",
+          "note": "An isolated population of a few hundred whales (the Cook Inlet subpopulation is assessed separately).",
+          "help": "Stay at least 100 yards from whales and report beluga sightings to NOAA.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Beluga_whale",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Oceanogr%C3%A0fic_29102004.jpg/330px-Oceanogr%C3%A0fic_29102004.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg"
+        },
+        {
+          "common": "Steller sea lion (Western DPS)",
+          "scientific": "Eumetopias jubatus",
+          "iucn": "NT",
+          "esa": "Endangered",
+          "wiki": "Steller sea lion",
+          "note": "Western population crashed by about 80% from the 1970s.",
+          "help": "Never approach haul-outs or rookeries; federal no-approach zones surround the major Western DPS rookeries.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Steller_sea_lion",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Steller_sea_lions_%28Eumetopias_jubatus_monteriensis%29_females_Tofino.jpg/330px-Steller_sea_lions_%28Eumetopias_jubatus_monteriensis%29_females_Tofino.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Steller_sea_lions_%28Eumetopias_jubatus_monteriensis%29_females_Tofino.jpg"
+        },
+        {
+          "common": "Steller's eider",
+          "scientific": "Polysticta stelleri",
+          "iucn": "VU",
+          "esa": "Threatened",
+          "wiki": "Steller's eider",
+          "note": "Thousands winter near Homer.",
+          "help": "Hunters: learn to identify this protected sea duck.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Steller's_eider",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Polysticta_stelleri.jpg/330px-Polysticta_stelleri.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Polysticta_stelleri.jpg"
+        }
+      ],
+      "recreation": [
+        "Water stays below 13°C even in summer: wear a drysuit or wetsuit for any immersion.",
+        "Tides run up to 8 m: plan beach walks and kayak crossings around tide tables.",
+        "Follow NOAA marine-mammal viewing distances: 100 yards for whales, 50 yards for seals and sea lions.",
+        "Check paralytic-shellfish-poisoning advisories before harvesting clams or mussels."
+      ],
+      "origin": {
+        "title": "The Alaska Coastal Current",
+        "text": "Fresh meltwater from Gulf of Alaska glaciers rides west in the Alaska Coastal Current and swings into Cook Inlet, carrying plankton that feeds the bay. Local glaciers such as Grewingk add more milky, silt-laden meltwater.",
+        "path": [
+          [
+            60,
+            -145.5
+          ],
+          [
+            59.6,
+            -147.8
+          ],
+          [
+            59.3,
+            -149.6
+          ],
+          [
+            59.1,
+            -151.2
+          ],
+          [
+            59.4,
+            -151.6
+          ],
+          [
+            59.6,
+            -151.4
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Kachemak Bay",
+          "url": "https://coast.noaa.gov/nerrs/reserves/kachemak-bay.html"
+        },
+        {
+          "label": "NERRS CDMO (SWMP station kachd)",
+          "url": "https://cdmo.baruch.sc.edu/"
+        },
+        {
+          "label": "NOAA Fisheries: Cook Inlet beluga",
+          "url": "https://www.fisheries.noaa.gov/species/beluga-whale"
+        },
+        {
+          "label": "USGS 15239070",
+          "url": "https://waterdata.usgs.gov/monitoring-location/15239070/"
+        }
+      ]
+    },
+    {
+      "id": "jobos-bay",
+      "name": "Jobos Bay",
+      "region": "Puerto Rico, USA",
+      "type": "Tropical estuary",
+      "lat": 17.94,
+      "lng": -66.22,
+      "nerrs": "Jobos Bay NERR",
+      "summary": "Mangrove cays, seagrass beds and coral reefs on Puerto Rico's south coast: the only reserve of the US National Estuarine Research Reserve System in the Caribbean.",
+      "usgs": null,
+      "reference": {
+        "temperature": 29.5,
+        "dissolvedOxygen": 5.8,
+        "salinity": 35,
+        "ph": 8,
+        "turbidity": 3,
+        "season": "summer"
+      },
+      "species": [
+        {
+          "common": "Hawksbill sea turtle",
+          "scientific": "Eretmochelys imbricata",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Hawksbill sea turtle",
+          "note": "Feeds on sponges on the reefs; historically hunted for 'tortoiseshell'.",
+          "help": "Never buy tortoiseshell souvenirs.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/330px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
+        },
+        {
+          "common": "Antillean manatee",
+          "scientific": "Trichechus manatus manatus",
+          "iucn": "EN",
+          "esa": "Threatened",
+          "wiki": "Antillean manatee",
+          "note": "Grazes the seagrass beds of the bay.",
+          "help": "Obey slow-speed zones and avoid propeller damage to seagrass.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/West_Indian_manatee",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/330px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+        },
+        {
+          "common": "Elkhorn coral",
+          "scientific": "Acropora palmata",
+          "iucn": "CR",
+          "esa": "Threatened",
+          "wiki": "Elkhorn coral",
+          "note": "Once the Caribbean's main reef builder; devastated by disease and bleaching.",
+          "help": "Never stand on or touch coral; use mooring buoys instead of anchors.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Elkhorn_coral",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Elkhorn_coral.jpg/330px-Elkhorn_coral.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Elkhorn_coral.jpg"
+        }
+      ],
+      "recreation": [
+        "Snorkel with fins kept off the bottom and keep your hands to yourself.",
+        "Use mineral sunscreen or a rash guard.",
+        "Kayak the mangrove channels quietly; don't break branches or roots.",
+        "Never feed fish, which changes their behaviour and harms reefs."
+      ],
+      "origin": {
+        "title": "Trade-wind water from the Atlantic",
+        "text": "Water bathing Puerto Rico's south coast travels west across the tropical Atlantic in the North Equatorial Current, then flows into the Caribbean as the Caribbean Current, which eventually feeds the Gulf Stream.",
+        "path": [
+          [
+            15,
+            -45
+          ],
+          [
+            15.8,
+            -52
+          ],
+          [
+            16.6,
+            -58.5
+          ],
+          [
+            17.2,
+            -62.5
+          ],
+          [
+            17.6,
+            -64.8
+          ],
+          [
+            17.94,
+            -66.22
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "NOAA NERRS: Jobos Bay",
+          "url": "https://coast.noaa.gov/nerrs/reserves/jobos-bay.html"
+        },
+        {
+          "label": "NOAA Fisheries: Elkhorn coral",
+          "url": "https://www.fisheries.noaa.gov/species/elkhorn-coral"
+        }
+      ]
+    },
+    {
+      "id": "gulf-of-aqaba",
+      "name": "Gulf of Aqaba (Red Sea)",
+      "region": "Aqaba, Jordan",
+      "type": "Coral reef sea",
+      "lat": 29.45,
+      "lng": 34.97,
+      "nerrs": null,
+      "summary": "Jordan's only coastline: 27 km of fringing reef in the Aqaba Marine Reserve. Gulf of Aqaba corals tolerate heat unusually well, making them a potential refuge for reefs in a warming world.",
+      "usgs": null,
+      "reference": {
+        "temperature": 26,
+        "dissolvedOxygen": 6.3,
+        "salinity": 40.5,
+        "ph": 8.2,
+        "turbidity": 0.5,
+        "season": "summer surface"
+      },
+      "species": [
+        {
+          "common": "Hawksbill sea turtle",
+          "scientific": "Eretmochelys imbricata",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Hawksbill sea turtle",
+          "note": "Seen by divers along the Aqaba reefs.",
+          "help": "Watch from a distance; don't chase or touch turtles while diving.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/330px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
+        },
+        {
+          "common": "Humphead wrasse",
+          "scientific": "Cheilinus undulatus",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Humphead wrasse",
+          "note": "One of the largest reef fish; targeted by the live-fish trade.",
+          "help": "Don't eat reef fish of unknown origin; support marine-reserve rules.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Humphead_wrasse",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Cheilinus_undulatus_Maldives.JPG/330px-Cheilinus_undulatus_Maldives.JPG",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Cheilinus_undulatus_Maldives.JPG"
+        },
+        {
+          "common": "Dugong",
+          "scientific": "Dugong dugon",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Dugong",
+          "note": "Very rare in the gulf; depends on seagrass beds near the shore.",
+          "help": "Report sightings to the Aqaba Marine Reserve and keep boats off seagrass.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Dugong",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/330px-Dugong.JPG",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Dugong.JPG"
+        },
+        {
+          "common": "Scalloped hammerhead",
+          "scientific": "Sphyrna lewini",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Scalloped hammerhead",
+          "note": "Caught for the fin trade throughout the Red Sea.",
+          "help": "Refuse shark-fin products.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Scalloped_hammerhead",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg/330px-Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg"
+        }
+      ],
+      "recreation": [
+        "Dive and snorkel only at marked sites in the Aqaba Marine Reserve and enter the water from the designated sandy channels.",
+        "Never touch, stand on or collect coral, shells or sea urchins.",
+        "Don't feed fish; keep fins off the reef and stay neutrally buoyant.",
+        "Use reef-safe sunscreen and take all rubbish home: plastic is a major threat in the gulf."
+      ],
+      "origin": {
+        "title": "Through the Gate of Tears",
+        "text": "Aqaba's water enters the Red Sea from the Indian Ocean through the narrow Bab-el-Mandeb strait, then travels more than 2,000 km north, getting saltier as the desert sun evaporates it, before squeezing through the Straits of Tiran into the deep Gulf of Aqaba.",
+        "path": [
+          [
+            12.6,
+            43.4
+          ],
+          [
+            15.5,
+            41.8
+          ],
+          [
+            19.5,
+            38.9
+          ],
+          [
+            23.5,
+            36.8
+          ],
+          [
+            26.5,
+            35
+          ],
+          [
+            27.95,
+            34.45
+          ],
+          [
+            28.8,
+            34.75
+          ],
+          [
+            29.45,
+            34.97
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "Aqaba Special Economic Zone Authority: Aqaba Marine Reserve",
+          "url": "https://aseza.jo/"
+        },
+        {
+          "label": "Royal Marine Conservation Society of Jordan (JREDS)",
+          "url": "https://jreds.org/"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "dead-sea",
+      "name": "Dead Sea",
+      "region": "Jordan",
+      "type": "Hypersaline lake",
+      "lat": 31.5,
+      "lng": 35.5,
+      "nerrs": null,
+      "special": "hypersaline",
+      "summary": "The lowest point on land (about 430 m below sea level) and almost ten times saltier than the ocean, so no fish can live in it. Its level falls by about a metre a year because the Jordan River is almost fully diverted upstream.",
+      "usgs": null,
+      "reference": {
+        "temperature": 31,
+        "dissolvedOxygen": 1,
+        "salinity": 340,
+        "ph": 6.3,
+        "turbidity": 1,
+        "season": "summer surface (salinity ≈ 340 g/L)"
+      },
+      "species": [
+        {
+          "common": "Nubian ibex",
+          "scientific": "Capra nubiana",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Nubian ibex",
+          "note": "Not aquatic, but depends on the freshwater springs of Wadi Mujib and other canyons that drain toward the Dead Sea.",
+          "help": "Visit springs and wadis quietly, stay on trails in the Mujib Biosphere Reserve, and never leave rubbish near water sources.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Nubian_ibex",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/PikiWiki_Israel_38769_Male_Ibex.jpg/330px-PikiWiki_Israel_38769_Male_Ibex.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_38769_Male_Ibex.jpg"
+        }
+      ],
+      "recreation": [
+        "Float, don't swim: keep your face out of the water. A mouthful of Dead Sea brine is a medical emergency.",
+        "Limit floating to 15–20 minutes and rinse in fresh water afterwards.",
+        "Don't shave beforehand: tiny cuts sting badly in the brine.",
+        "Use official beaches only: sinkholes are opening along the retreating shoreline."
+      ],
+      "origin": {
+        "title": "The Jordan River, mostly diverted",
+        "text": "Snowmelt from Mount Hermon feeds the Sea of Galilee and the Jordan River, which historically delivered over 1 billion m³ a year to the Dead Sea. Today only a small fraction arrives, so the sea is shrinking.",
+        "path": [
+          [
+            33.3,
+            35.7
+          ],
+          [
+            32.95,
+            35.62
+          ],
+          [
+            32.8,
+            35.58
+          ],
+          [
+            32.4,
+            35.58
+          ],
+          [
+            31.95,
+            35.55
+          ],
+          [
+            31.76,
+            35.55
+          ],
+          [
+            31.5,
+            35.5
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "Royal Society for the Conservation of Nature: Mujib Biosphere Reserve",
+          "url": "https://www.rscn.org.jo/"
+        },
+        {
+          "label": "NASA Earth Observatory (Dead Sea satellite imagery)",
+          "url": "https://earthobservatory.nasa.gov/"
+        },
+        {
+          "label": "IUCN Red List: Nubian ibex",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "great-barrier-reef",
+      "name": "Great Barrier Reef",
+      "region": "Queensland, Australia",
+      "type": "Coral reef",
+      "lat": -18.29,
+      "lng": 147.7,
+      "nerrs": null,
+      "summary": "The world's largest reef system, about 2,300 km of reefs and islands, visible from space. Since 2016 marine heatwaves have caused repeated mass bleaching.",
+      "usgs": null,
+      "reference": {
+        "temperature": 28,
+        "dissolvedOxygen": 6.4,
+        "salinity": 35,
+        "ph": 8.05,
+        "turbidity": 1,
+        "season": "summer, outer reef"
+      },
+      "species": [
+        {
+          "common": "Dugong",
+          "scientific": "Dugong dugon",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Dugong",
+          "note": "The reef holds one of the world's largest dugong populations.",
+          "help": "Go slow in 'Go Slow' zones and keep 50 m from dugongs.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Dugong",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dugong.JPG/330px-Dugong.JPG",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Dugong.JPG"
+        },
+        {
+          "common": "Hawksbill sea turtle",
+          "scientific": "Eretmochelys imbricata",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Hawksbill sea turtle",
+          "note": "Nests in the northern Great Barrier Reef.",
+          "help": "Choose eco-certified tour operators.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/330px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
+        },
+        {
+          "common": "Australian snubfin dolphin",
+          "scientific": "Orcaella heinsohni",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Australian snubfin dolphin",
+          "note": "Lives in inshore waters and river mouths along the reef coast.",
+          "help": "Report sightings through a citizen-science app such as Eye on the Reef.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Australian_snubfin_dolphin",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Snubfin-3.jpg/330px-Snubfin-3.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Snubfin-3.jpg"
+        },
+        {
+          "common": "Loggerhead sea turtle",
+          "scientific": "Caretta caretta",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Loggerhead sea turtle",
+          "note": "Mon Repos near Bundaberg is a key South Pacific nesting beach.",
+          "help": "Join ranger-guided turtle walks instead of approaching nests alone.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Loggerhead_sea_turtle.jpg/330px-Loggerhead_sea_turtle.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle.jpg"
+        }
+      ],
+      "recreation": [
+        "Follow the marine park zoning map: green zones are no-take.",
+        "Use public moorings; never anchor on coral.",
+        "Wear a stinger suit in summer, when box jellyfish and Irukandji are present.",
+        "Report bleaching, crown-of-thorns starfish and injured wildlife via Eye on the Reef."
+      ],
+      "origin": {
+        "title": "Across the whole Pacific",
+        "text": "The South Equatorial Current carries water westward across the Pacific and splits when it hits the reef. Part turns south as the East Australian Current, the 'EAC' that also brings tropical fish to Sydney.",
+        "path": [
+          [
+            -10,
+            -175
+          ],
+          [
+            -12.5,
+            170
+          ],
+          [
+            -15,
+            158
+          ],
+          [
+            -17,
+            150.5
+          ],
+          [
+            -18.29,
+            147.7
+          ],
+          [
+            -21,
+            152.5
+          ],
+          [
+            -26,
+            154
+          ],
+          [
+            -32,
+            153.3
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "Great Barrier Reef Marine Park Authority",
+          "url": "https://www.gbrmpa.gov.au/"
+        },
+        {
+          "label": "Australian Institute of Marine Science: Long-term monitoring",
+          "url": "https://www.aims.gov.au/"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-balearic",
+      "name": "Mediterranean Sea (Balearic Islands)",
+      "region": "Spain",
+      "type": "Enclosed sea",
+      "lat": 39.5,
+      "lng": 2.9,
+      "nerrs": null,
+      "summary": "Underwater meadows of Posidonia seagrass around the Balearics contain some of the oldest living organisms on Earth and keep the water famously clear. The Mediterranean is warming faster than the global ocean.",
+      "usgs": null,
+      "reference": {
+        "temperature": 26,
+        "dissolvedOxygen": 6.8,
+        "salinity": 37.8,
+        "ph": 8.1,
+        "turbidity": 0.5,
+        "season": "summer surface"
+      },
+      "species": [
+        {
+          "common": "Mediterranean monk seal",
+          "scientific": "Monachus monachus",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Mediterranean monk seal",
+          "note": "Slowly recovering (downlisted from Endangered in 2023) but still one of the rarest seals.",
+          "help": "Never enter sea caves where seals may rest or give birth.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Mediterranean_monk_seal",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Monachus_monachus_DSC_0274.jpg/330px-Monachus_monachus_DSC_0274.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_DSC_0274.jpg"
+        },
+        {
+          "common": "Noble pen shell (fan mussel)",
+          "scientific": "Pinna nobilis",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Pinna nobilis",
+          "note": "A parasite killed almost every individual from 2016 onward.",
+          "help": "Report live pen shells to scientists, and never touch or remove one.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Pinna_nobilis",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Pinnidae_-_Pinna_nobilis.jpg/330px-Pinnidae_-_Pinna_nobilis.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Pinnidae_-_Pinna_nobilis.jpg"
+        },
+        {
+          "common": "Angelshark",
+          "scientific": "Squatina squatina",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Angelshark",
+          "note": "Once common, now restricted to a few areas.",
+          "help": "Divers: log sightings with angel shark conservation projects.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Angelshark",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Squatina_australis.jpg/330px-Squatina_australis.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Squatina_australis.jpg"
+        }
+      ],
+      "recreation": [
+        "Anchor on sand, never on Posidonia: the Balearics fine boats that damage meadows.",
+        "Leave Posidonia leaves on the beach; they protect sand from erosion.",
+        "Don't collect shells, urchins or pen shells.",
+        "Use biodegradable sunscreen in coves with little water exchange."
+      ],
+      "origin": {
+        "title": "Atlantic water through Gibraltar",
+        "text": "The Mediterranean loses more water to evaporation than rivers supply, so Atlantic water constantly flows in at the surface through the 14 km-wide Strait of Gibraltar while dense, salty Mediterranean water spills out underneath.",
+        "path": [
+          [
+            36,
+            -9
+          ],
+          [
+            35.95,
+            -5.6
+          ],
+          [
+            36.1,
+            -3
+          ],
+          [
+            36.8,
+            -0.5
+          ],
+          [
+            37.8,
+            1.2
+          ],
+          [
+            39,
+            2.3
+          ],
+          [
+            39.5,
+            2.9
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "IUCN Red List: Mediterranean monk seal (2023)",
+          "url": "https://www.iucnredlist.org/search?query=Monachus%20monachus"
+        },
+        {
+          "label": "Govern de les Illes Balears: Posidonia protection",
+          "url": "https://www.caib.es/"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "amazon-river",
+      "name": "Amazon River (Meeting of Waters)",
+      "region": "Manaus, Brazil",
+      "type": "River",
+      "lat": -3.13,
+      "lng": -59.9,
+      "nerrs": null,
+      "summary": "Near Manaus, the black Rio Negro and the sandy Solimões run side by side for kilometres without mixing. The Amazon carries about a fifth of all river water that reaches the world's oceans.",
+      "usgs": null,
+      "reference": {
+        "temperature": 29,
+        "dissolvedOxygen": 5.5,
+        "salinity": 0.02,
+        "ph": 6.6,
+        "turbidity": 60,
+        "season": "high-water season, Solimões"
+      },
+      "species": [
+        {
+          "common": "Amazon river dolphin (boto)",
+          "scientific": "Inia geoffrensis",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Amazon river dolphin",
+          "note": "Killed for fishing bait and hit by heatwaves; in 2023 more than 200 died in Lake Tefé when water overheated.",
+          "help": "Avoid tours that feed or swim with botos; don't buy piracatinga (catfish) caught with dolphin bait.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Amazonas-Flussdelfin_Orinoko3.jpg/330px-Amazonas-Flussdelfin_Orinoko3.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Amazonas-Flussdelfin_Orinoko3.jpg"
+        },
+        {
+          "common": "Tucuxi",
+          "scientific": "Sotalia fluviatilis",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Tucuxi",
+          "note": "Small grey river dolphin, often drowned in gillnets.",
+          "help": "Support community-based fishing agreements.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Tucuxi",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Sotalia_fluviatilis_Amazon_River_Dolphin.jpg/330px-Sotalia_fluviatilis_Amazon_River_Dolphin.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Sotalia_fluviatilis_Amazon_River_Dolphin.jpg"
+        },
+        {
+          "common": "Giant otter",
+          "scientific": "Pteronura brasiliensis",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Giant otter",
+          "note": "Mercury from gold mining contaminates its fish prey.",
+          "help": "Buy certified, conflict-free gold and jewellery.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Giant_otter",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Giant_otters_%28Pteronura_brasiliensis%29.jpg/330px-Giant_otters_%28Pteronura_brasiliensis%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Giant_otters_%28Pteronura_brasiliensis%29.jpg"
+        },
+        {
+          "common": "Amazonian manatee",
+          "scientific": "Trichechus inunguis",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Amazonian manatee",
+          "note": "Still hunted illegally in remote areas.",
+          "help": "Support manatee rehabilitation programmes in Manaus.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Amazonian_manatee",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Manati_amazonico_en_Iquitos.jpg/330px-Manati_amazonico_en_Iquitos.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Manati_amazonico_en_Iquitos.jpg"
+        }
+      ],
+      "recreation": [
+        "Swim only where locals do: currents, stingrays and electric fish are real hazards.",
+        "Shuffle your feet in shallow sandy water to warn freshwater stingrays.",
+        "Choose lodges that hire local guides and treat their waste.",
+        "Never buy wild animals or products made from them."
+      ],
+      "origin": {
+        "title": "From an Andean glacier, 6,400 km away",
+        "text": "The Amazon's most distant source is a trickle on Nevado Mismi in the Peruvian Andes. Rain recycled by the forest itself, the so-called 'flying rivers' of water vapour, keeps the whole basin fed.",
+        "path": [
+          [
+            -15.52,
+            -71.69
+          ],
+          [
+            -12.5,
+            -73.6
+          ],
+          [
+            -8.4,
+            -74.5
+          ],
+          [
+            -4.5,
+            -73.4
+          ],
+          [
+            -3.7,
+            -70
+          ],
+          [
+            -3.4,
+            -65.5
+          ],
+          [
+            -3.3,
+            -62
+          ],
+          [
+            -3.13,
+            -59.9
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "IUCN Red List: Inia geoffrensis",
+          "url": "https://www.iucnredlist.org/search?query=Inia%20geoffrensis"
+        },
+        {
+          "label": "Mamirauá Institute",
+          "url": "https://www.mamiraua.org.br/"
+        },
+        {
+          "label": "NASA Earth Observatory: Meeting of Waters",
+          "url": "https://earthobservatory.nasa.gov/"
+        }
+      ]
+    },
+    {
+      "id": "lake-baikal",
+      "name": "Lake Baikal",
+      "region": "Siberia, Russia",
+      "type": "Rift lake",
+      "lat": 53.5,
+      "lng": 108,
+      "nerrs": null,
+      "summary": "The world's oldest (25 million years) and deepest (1,642 m) lake holds about 20% of Earth's unfrozen fresh surface water. Most of its species live nowhere else.",
+      "usgs": null,
+      "reference": {
+        "temperature": 14,
+        "dissolvedOxygen": 11,
+        "salinity": 0.1,
+        "ph": 7.9,
+        "turbidity": 1,
+        "season": "summer surface"
+      },
+      "species": [
+        {
+          "common": "Siberian sturgeon",
+          "scientific": "Acipenser baerii",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Siberian sturgeon",
+          "note": "The Baikal population spawns in the Selenga River and is threatened by poaching and dams.",
+          "help": "Never buy wild sturgeon caviar or meat.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Siberian_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Acipenser_baerii.jpg/330px-Acipenser_baerii.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Acipenser_baerii.jpg"
+        },
+        {
+          "common": "Baikal seal (nerpa)",
+          "scientific": "Pusa sibirica",
+          "iucn": "LC",
+          "esa": null,
+          "wiki": "Baikal seal",
+          "note": "Not endangered, but found only here: the world's only exclusively freshwater seal.",
+          "help": "Keep boats away from seal rookeries on the Ushkany Islands.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Baikal_seal",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Nerpa_%28Pusa_sibirica%29_%283635255975%29.jpg/330px-Nerpa_%28Pusa_sibirica%29_%283635255975%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Nerpa_%28Pusa_sibirica%29_%283635255975%29.jpg"
+        }
+      ],
+      "recreation": [
+        "Use eco-friendly soap or none at all: phosphate pollution is driving algae onto Baikal's shores.",
+        "Camp only at designated sites in national parks around the lake.",
+        "Winter ice can crack suddenly; cross only on official ice roads.",
+        "Never pour waste water into the lake, even 'grey' water."
+      ],
+      "origin": {
+        "title": "The Selenga, from Mongolia",
+        "text": "More than 300 rivers flow into Baikal but only one, the Angara, flows out. Half the inflow comes from the Selenga, which starts in Mongolia, so mining and farming there directly affect the lake.",
+        "path": [
+          [
+            49.6,
+            100.1
+          ],
+          [
+            49.9,
+            103
+          ],
+          [
+            50.25,
+            106.2
+          ],
+          [
+            51.2,
+            106.7
+          ],
+          [
+            52.25,
+            106.3
+          ],
+          [
+            52.9,
+            107.3
+          ],
+          [
+            53.5,
+            108
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "UNESCO World Heritage: Lake Baikal",
+          "url": "https://whc.unesco.org/en/list/754/"
+        },
+        {
+          "label": "IUCN Red List: Acipenser baerii",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "gulf-of-california",
+      "name": "Upper Gulf of California",
+      "region": "Baja California & Sonora, Mexico",
+      "type": "Marginal sea",
+      "lat": 31.1,
+      "lng": -114.6,
+      "nerrs": null,
+      "summary": "Jacques Cousteau called the Gulf 'the world's aquarium'. Its upper reaches are the only home of the vaquita, the world's rarest marine mammal, with fewer than a dozen individuals left.",
+      "usgs": null,
+      "reference": {
+        "temperature": 30,
+        "dissolvedOxygen": 5.5,
+        "salinity": 37,
+        "ph": 8,
+        "turbidity": 15,
+        "season": "summer surface"
+      },
+      "species": [
+        {
+          "common": "Vaquita",
+          "scientific": "Phocoena sinus",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Vaquita",
+          "note": "Drowns as bycatch in illegal gillnets set for totoaba, whose swim bladders are trafficked.",
+          "help": "Buy only 'vaquita-safe' Gulf shrimp, and support net-removal patrols.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Vaquita",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Vaquita_size.svg/330px-Vaquita_size.svg.png",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Vaquita_size.svg"
+        },
+        {
+          "common": "Whale shark",
+          "scientific": "Rhincodon typus",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Whale shark",
+          "note": "Gathers to feed in Bahía de los Ángeles and La Paz.",
+          "help": "Swim no closer than 2 m, never touch, no flash, and use licensed operators.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Whale_shark",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/330px-Similan_Dive_Center_-_great_whale_shark.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+        },
+        {
+          "common": "Scalloped hammerhead",
+          "scientific": "Sphyrna lewini",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Scalloped hammerhead",
+          "note": "Seamount schools in the Gulf have declined sharply.",
+          "help": "Refuse shark-fin products.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Scalloped_hammerhead",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg/330px-Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg"
+        }
+      ],
+      "recreation": [
+        "Respect the vaquita refuge: no gillnets and no motorised boats in the zero-tolerance area.",
+        "Hire local, licensed guides for whale-shark encounters.",
+        "Keep 100 m from whales and dolphins.",
+        "Take only photos from tidepools and beaches."
+      ],
+      "origin": {
+        "title": "Where the Colorado River used to arrive",
+        "text": "The Colorado River starts in the Rocky Mountains, but after dams and diversions for 40 million people it usually dries up before reaching the Gulf. The Upper Gulf is now fed mostly by Pacific water and strong tides.",
+        "path": [
+          [
+            40.25,
+            -105.83
+          ],
+          [
+            39.05,
+            -108.55
+          ],
+          [
+            38.57,
+            -109.55
+          ],
+          [
+            36.1,
+            -111.4
+          ],
+          [
+            36.1,
+            -113.9
+          ],
+          [
+            36.02,
+            -114.74
+          ],
+          [
+            32.72,
+            -114.72
+          ],
+          [
+            31.85,
+            -114.95
+          ],
+          [
+            31.1,
+            -114.6
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "IUCN Red List: Vaquita",
+          "url": "https://www.iucnredlist.org/search?query=Phocoena%20sinus"
+        },
+        {
+          "label": "NOAA Fisheries: Vaquita",
+          "url": "https://www.fisheries.noaa.gov/species/vaquita"
+        },
+        {
+          "label": "IUCN SSC Cetacean Specialist Group",
+          "url": "https://www.iucn-csg.org/"
+        }
+      ]
+    },
+    {
+      "id": "mekong",
+      "name": "Mekong River at Kratie",
+      "region": "Cambodia",
+      "type": "River",
+      "lat": 12.49,
+      "lng": 106.02,
+      "nerrs": null,
+      "summary": "Deep pools near Kratie shelter the last Irrawaddy dolphins of the Mekong. The river feeds about 60 million people and supports the world's largest inland fishery.",
+      "usgs": null,
+      "reference": {
+        "temperature": 28,
+        "dissolvedOxygen": 6.5,
+        "salinity": 0.1,
+        "ph": 7.5,
+        "turbidity": 80,
+        "season": "wet season"
+      },
+      "species": [
+        {
+          "common": "Irrawaddy dolphin",
+          "scientific": "Orcaella brevirostris",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "Irrawaddy dolphin",
+          "note": "The Mekong subpopulation numbers around 90; gillnet bycatch is the main threat.",
+          "help": "Watch from community-run boats that cut their engines near dolphins.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Irrawaddy_dolphin",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Irrawaddy_dolphin-Orcaella_brevirostris_by_2eight.jpg/330px-Irrawaddy_dolphin-Orcaella_brevirostris_by_2eight.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Irrawaddy_dolphin-Orcaella_brevirostris_by_2eight.jpg"
+        },
+        {
+          "common": "Mekong giant catfish",
+          "scientific": "Pangasianodon gigas",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Mekong giant catfish",
+          "note": "One of the largest freshwater fish; dams block its migration.",
+          "help": "Support free-flowing river campaigns and sustainable seafood choices.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Mekong_giant_catfish",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Pangasianodon_gigas_in_Gifu_World_Fresh_Water_Aquarium_-_2.jpg/330px-Pangasianodon_gigas_in_Gifu_World_Fresh_Water_Aquarium_-_2.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Pangasianodon_gigas_in_Gifu_World_Fresh_Water_Aquarium_-_2.jpg"
+        }
+      ],
+      "recreation": [
+        "Use only licensed dolphin-watching boats; no swimming with dolphins.",
+        "Avoid single-use plastic: much of it ends up in the river.",
+        "Swim only in calm, local swimming spots during the dry season.",
+        "Respect fishing grounds and community conservation zones."
+      ],
+      "origin": {
+        "title": "From the Tibetan Plateau",
+        "text": "The Mekong begins 4,900 m up on the Tibetan Plateau and flows 4,900 km through China, Myanmar, Laos, Thailand, Cambodia and Vietnam. Upstream dams now trap much of the sediment the delta needs.",
+        "path": [
+          [
+            33.45,
+            94.7
+          ],
+          [
+            31.1,
+            97.2
+          ],
+          [
+            27.3,
+            99.1
+          ],
+          [
+            22,
+            100.8
+          ],
+          [
+            19.9,
+            102.14
+          ],
+          [
+            17.97,
+            102.6
+          ],
+          [
+            15.12,
+            105.8
+          ],
+          [
+            13.55,
+            105.97
+          ],
+          [
+            12.49,
+            106.02
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "WWF: Mekong Irrawaddy dolphins",
+          "url": "https://www.worldwildlife.org/species/irrawaddy-dolphin"
+        },
+        {
+          "label": "Mekong River Commission",
+          "url": "https://www.mrcmekong.org/"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "ganges",
+      "name": "Ganges River at Varanasi",
+      "region": "Uttar Pradesh, India",
+      "type": "River",
+      "lat": 25.32,
+      "lng": 83.01,
+      "nerrs": null,
+      "summary": "Sacred to hundreds of millions of people. The Ganges is home to India's national aquatic animal, the nearly blind Ganges river dolphin, but bacterial pollution often exceeds bathing standards.",
+      "usgs": null,
+      "reference": {
+        "temperature": 28,
+        "dissolvedOxygen": 6,
+        "salinity": 0.3,
+        "ph": 8,
+        "turbidity": 50,
+        "season": "post-monsoon"
+      },
+      "species": [
+        {
+          "common": "Ganges river dolphin",
+          "scientific": "Platanista gangetica",
+          "iucn": "EN",
+          "esa": null,
+          "wiki": "South Asian river dolphin",
+          "note": "Navigates by echolocation in murky water; dams, pollution and bycatch fragment its range.",
+          "help": "Don't dump offerings, plastic or flowers wrapped in plastic into the river.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/South_Asian_river_dolphin",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Ganges_River_Dolphin_cropped.jpg/330px-Ganges_River_Dolphin_cropped.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Ganges_River_Dolphin_cropped.jpg"
+        },
+        {
+          "common": "Gharial",
+          "scientific": "Gavialis gangeticus",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Gharial",
+          "note": "A fish-eating crocodilian with fewer than 1,000 adults left.",
+          "help": "Support sand-mining controls, which protect nesting banks.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Gharial",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Gharial_%28Gavialis_gangeticus%29_male.jpg/330px-Gharial_%28Gavialis_gangeticus%29_male.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Gharial_%28Gavialis_gangeticus%29_male.jpg"
+        }
+      ],
+      "recreation": [
+        "Check local water-quality reports: faecal bacteria often exceed bathing limits.",
+        "Keep head and mouth above water if bathing at the ghats.",
+        "Choose rowing boats over motor boats near dolphin areas.",
+        "Use designated sites for offerings instead of throwing items into the river."
+      ],
+      "origin": {
+        "title": "The Gangotri glacier",
+        "text": "The Ganges begins as the Bhagirathi at the Gangotri glacier in the Himalaya. Glacier melt and monsoon rain together feed a basin that is home to over 400 million people.",
+        "path": [
+          [
+            30.93,
+            79.07
+          ],
+          [
+            30.4,
+            78.48
+          ],
+          [
+            30.1,
+            78.3
+          ],
+          [
+            29.4,
+            78.7
+          ],
+          [
+            27.9,
+            79.9
+          ],
+          [
+            26.45,
+            80.35
+          ],
+          [
+            25.43,
+            81.88
+          ],
+          [
+            25.32,
+            83.01
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "Namami Gange Programme",
+          "url": "https://nmcg.nic.in/"
+        },
+        {
+          "label": "IUCN Red List: Platanista gangetica",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "galapagos",
+      "name": "Galápagos Marine Reserve",
+      "region": "Ecuador",
+      "type": "Oceanic islands",
+      "lat": -0.6,
+      "lng": -90.4,
+      "nerrs": null,
+      "summary": "Three ocean currents meet here, so penguins share the water with tropical reef fish. A UNESCO World Heritage site and one of the largest marine reserves on Earth.",
+      "usgs": null,
+      "reference": {
+        "temperature": 23,
+        "dissolvedOxygen": 6.5,
+        "salinity": 34.8,
+        "ph": 8.05,
+        "turbidity": 1,
+        "season": "warm season"
+      },
+      "species": [
+        {
+          "common": "Galápagos penguin",
+          "scientific": "Spheniscus mendiculus",
+          "iucn": "EN",
+          "esa": "Endangered",
+          "wiki": "Galápagos penguin",
+          "note": "The only penguin north of the equator; El Niño events cut its food supply.",
+          "help": "Keep 2 m away and follow park-guide instructions.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Galapagos_penguin",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Spheniscus_mendiculus_450655596.jpg/330px-Spheniscus_mendiculus_450655596.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Spheniscus_mendiculus_450655596.jpg"
+        },
+        {
+          "common": "Scalloped hammerhead",
+          "scientific": "Sphyrna lewini",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Scalloped hammerhead",
+          "note": "Huge schools at Darwin and Wolf islands are a global stronghold.",
+          "help": "Support the marine reserve's no-take zones.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Scalloped_hammerhead",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg/330px-Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg"
+        },
+        {
+          "common": "Marine iguana",
+          "scientific": "Amblyrhynchus cristatus",
+          "iucn": "VU",
+          "esa": null,
+          "wiki": "Marine iguana",
+          "note": "The world's only ocean-going lizard; vulnerable to El Niño and plastic.",
+          "help": "Never touch wildlife and pack out all waste.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Marine_iguana",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Amblyrhynchus_cristatus_%283838137696%29.jpg/330px-Amblyrhynchus_cristatus_%283838137696%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_%283838137696%29.jpg"
+        }
+      ],
+      "recreation": [
+        "Snorkel and dive only with licensed naturalist guides.",
+        "Stay 2 m from all animals, including sea lions that approach you.",
+        "No flash photography, no feeding and no souvenirs from nature.",
+        "Rinse gear between islands to avoid moving invasive species."
+      ],
+      "origin": {
+        "title": "Cold water from Antarctica",
+        "text": "The Humboldt Current carries cold water north from the Southern Ocean along South America, while the deep Cromwell Current upwells against the western islands. Their nutrients make the Galápagos far more productive than the tropics around them.",
+        "path": [
+          [
+            -35,
+            -74
+          ],
+          [
+            -25,
+            -72.5
+          ],
+          [
+            -15,
+            -77
+          ],
+          [
+            -7,
+            -82
+          ],
+          [
+            -2.5,
+            -87
+          ],
+          [
+            -0.6,
+            -90.4
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "Galápagos National Park Directorate",
+          "url": "https://galapagos.gob.ec/"
+        },
+        {
+          "label": "UNESCO World Heritage: Galápagos Islands",
+          "url": "https://whc.unesco.org/en/list/1/"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "baltic-sea",
+      "name": "Baltic Sea (Gotland Basin)",
+      "region": "Sweden",
+      "type": "Brackish sea",
+      "lat": 57.4,
+      "lng": 18.9,
+      "nerrs": null,
+      "summary": "One of the world's largest brackish seas, and home to some of its largest dead zones. Fertiliser runoff from nine countries fuels algae, and deep water has lost its oxygen.",
+      "usgs": null,
+      "reference": {
+        "temperature": 17,
+        "dissolvedOxygen": 8.5,
+        "salinity": 7,
+        "ph": 8.1,
+        "turbidity": 2,
+        "season": "summer surface"
+      },
+      "species": [
+        {
+          "common": "Harbour porpoise (Baltic Proper)",
+          "scientific": "Phocoena phocoena",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Harbour porpoise",
+          "note": "The Baltic Proper subpopulation numbers around 500 animals; gillnets and underwater noise are the main threats.",
+          "help": "Report porpoise sightings to national monitoring schemes.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Harbour_porpoise",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ecomare_-_bruinvis_Michael_in_2015_%28bruinvis-michael2015-9313-sw%29.jpg/330px-Ecomare_-_bruinvis_Michael_in_2015_%28bruinvis-michael2015-9313-sw%29.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Ecomare_-_bruinvis_Michael_in_2015_%28bruinvis-michael2015-9313-sw%29.jpg"
+        },
+        {
+          "common": "European eel",
+          "scientific": "Anguilla anguilla",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "European eel",
+          "note": "Glass-eel arrivals have dropped by over 90% since the 1980s.",
+          "help": "Don't eat eel; much of it is trafficked.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/European_eel",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Anguilla_anguilla.jpg/330px-Anguilla_anguilla.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla.jpg"
+        },
+        {
+          "common": "Atlantic sturgeon (Baltic)",
+          "scientific": "Acipenser oxyrinchus",
+          "iucn": null,
+          "esa": null,
+          "wiki": "Atlantic sturgeon",
+          "note": "Extinct in the Baltic since the 1990s and now being reintroduced.",
+          "help": "Report tagged sturgeon catches and release the fish.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Atlantic_sturgeon",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg/330px-Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg"
+        }
+      ],
+      "recreation": [
+        "Avoid swimming in cyanobacteria blooms (green, paint-like surface scum), especially with children and dogs.",
+        "Use boat toilets with holding tanks: discharge is banned in the Baltic.",
+        "Choose phosphate-free detergents at holiday cottages.",
+        "Keep away from grey seal haul-outs during the pupping season."
+      ],
+      "origin": {
+        "title": "A rare gulp of North Sea water",
+        "text": "Salty, oxygen-rich water only enters the Baltic through the narrow Danish straits when strong storms push it in. These 'major Baltic inflows' happen just once every few years, and they are the only thing that refreshes the deep basins.",
+        "path": [
+          [
+            56.5,
+            5.5
+          ],
+          [
+            57.5,
+            9.5
+          ],
+          [
+            57.7,
+            10.6
+          ],
+          [
+            56.8,
+            11.5
+          ],
+          [
+            55.7,
+            12.7
+          ],
+          [
+            55.2,
+            14.5
+          ],
+          [
+            56,
+            17
+          ],
+          [
+            57.4,
+            18.9
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "HELCOM: State of the Baltic Sea",
+          "url": "https://helcom.fi/"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    },
+    {
+      "id": "yangtze-poyang",
+      "name": "Yangtze River & Poyang Lake",
+      "region": "Jiangxi, China",
+      "type": "River-lake system",
+      "lat": 29.1,
+      "lng": 116.25,
+      "nerrs": null,
+      "summary": "China's largest freshwater lake, linked to the Yangtze, is the last stronghold of the Yangtze finless porpoise. The baiji river dolphin, which lived here too, was declared functionally extinct in 2006.",
+      "usgs": null,
+      "reference": {
+        "temperature": 28,
+        "dissolvedOxygen": 7,
+        "salinity": 0.1,
+        "ph": 7.6,
+        "turbidity": 40,
+        "season": "summer flood season"
+      },
+      "species": [
+        {
+          "common": "Yangtze finless porpoise",
+          "scientific": "Neophocaena asiaeorientalis asiaeorientalis",
+          "iucn": "CR",
+          "esa": null,
+          "wiki": "Yangtze finless porpoise",
+          "note": "About 1,250 remain; numbers rose after the 10-year fishing ban began in 2021.",
+          "help": "Respect the Yangtze fishing ban; never buy wild-caught Yangtze fish.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Yangtze_finless_porpoise",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yangtze_finless_porpoise%2C_10_November_2006.jpg/330px-Yangtze_finless_porpoise%2C_10_November_2006.jpg",
+          "imageCredit": "https://commons.wikimedia.org/wiki/File:Yangtze_finless_porpoise%2C_10_November_2006.jpg"
+        },
+        {
+          "common": "Chinese sturgeon",
+          "scientific": "Acipenser sinensis",
+          "iucn": "CR",
+          "esa": "Endangered",
+          "wiki": "Chinese sturgeon",
+          "note": "The Three Gorges and Gezhouba dams block access to spawning grounds; natural spawning has nearly stopped.",
+          "help": "Support release-and-monitor programmes and dam fish-passage research.",
+          "wikiUrl": "https://en.wikipedia.org/wiki/Chinese_sturgeon"
+        }
+      ],
+      "recreation": [
+        "Swimming in the Yangtze is dangerous: strong currents and shipping traffic.",
+        "Visit Poyang in winter for one of Asia's great bird spectacles, viewed from designated platforms.",
+        "Don't fish: the whole Yangtze basin is under a fishing ban until 2030.",
+        "Report injured porpoises to local fisheries authorities."
+      ],
+      "origin": {
+        "title": "6,300 km from the roof of the world",
+        "text": "The Yangtze rises in the Tanggula Mountains of Qinghai and flows past Chongqing and through the Three Gorges. Poyang Lake swells and shrinks with the river, growing several-fold in the summer flood.",
+        "path": [
+          [
+            33.4,
+            91.1
+          ],
+          [
+            33,
+            95.5
+          ],
+          [
+            30,
+            99
+          ],
+          [
+            26.8,
+            102
+          ],
+          [
+            28.8,
+            104.6
+          ],
+          [
+            29.56,
+            106.55
+          ],
+          [
+            30.83,
+            111
+          ],
+          [
+            30.6,
+            114.3
+          ],
+          [
+            29.7,
+            116
+          ],
+          [
+            29.1,
+            116.25
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "label": "WWF: Yangtze finless porpoise",
+          "url": "https://www.worldwildlife.org/species/yangtze-finless-porpoise"
+        },
+        {
+          "label": "IUCN Red List",
+          "url": "https://www.iucnredlist.org/"
+        }
+      ]
+    }
+  ]
+}

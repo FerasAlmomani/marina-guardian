@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "name": "NOAA National Estuarine Research Reserve System: System-Wide Monitoring Program (NERRS SWMP)",
+      "url": "https://coast.noaa.gov/nerrs/research/",
+      "use": "Reserve descriptions and the typical water-quality ranges used as reference values for NERRS sites."
+    },
+    {
+      "name": "NERRS Centralized Data Management Office (CDMO)",
+      "url": "https://cdmo.baruch.sc.edu/",
+      "use": "SWMP station codes and long-term water-quality records for each reserve."
+    },
+    {
+      "name": "USGS Water Services: Instantaneous Values API",
+      "url": "https://waterservices.usgs.gov/docs/instantaneous-values/",
+      "use": "Live temperature, dissolved oxygen, specific conductance, salinity, pH and turbidity, fetched in your browser."
+    },
+    {
+      "name": "NOAA Fisheries: Marine Life Viewing Guidelines (Watching marine wildlife)",
+      "url": "https://www.fisheries.noaa.gov/topic/marine-life-viewing-guidelines",
+      "use": "Viewing distances and responsible-recreation guidance."
+    },
+    {
+      "name": "IUCN Red List of Threatened Species",
+      "url": "https://www.iucnredlist.org/",
+      "use": "Global conservation status of each species."
+    },
+    {
+      "name": "US Endangered Species Act listings (NOAA Fisheries & USFWS)",
+      "url": "https://www.fisheries.noaa.gov/species-directory/threatened-endangered",
+      "use": "US federal status, where applicable."
+    },
+    {
+      "name": "NASA Blue Marble, Black Marble & topography imagery (via three-globe)",
+      "url": "https://visibleearth.nasa.gov/",
+      "use": "Globe textures for day and night modes."
+    },
+    {
+      "name": "Wikipedia & Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/",
+      "use": "Species photographs. Each photo links to its Commons file page for author and licence."
+    }
+  ]
+}
