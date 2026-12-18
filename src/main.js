@@ -63,27 +63,29 @@ async function init() {
   // three.js + globe.gl are the heavy part (~580 kB gzip). Load them only after
   // the page has finished loading and the main thread is idle, so the list,
   // search and details panel are usable straight away.
-  // Without a GPU (software WebGL), a constantly animating globe would make the
-  // whole page sluggish, so keep the static poster and let people opt in.
-  if (hasWebGL() && softwareRenderer()) {
-    const b = $('#globe-start');
-    b.hidden = false;
-    b.addEventListener('click', () => {
-      b.hidden = true;
-      startGlobe();
-    });
-  } else whenIdle(startGlobe);
+  // The WebGL probe itself is not free, so it also waits for idle time.
+  whenIdle(() => {
+    const gl = probeWebGL();
+    if (!gl.ok) {
+      $('#globe-fallback').hidden = false;
+      $('#globe-poster')?.remove();
+    } else if (gl.software) {
+      // Without a GPU a constantly animating globe makes the whole page sluggish,
+      // so keep the static poster and let people opt in.
+      const b = $('#globe-start');
+      b.hidden = false;
+      b.addEventListener('click', () => {
+        b.hidden = true;
+        startGlobe();
+      });
+    } else startGlobe();
+  });
 
   if (window.matchMedia('(pointer: coarse)').matches) $('#hint').textContent = 'Drag to rotate · pinch to zoom · tap a red marker';
   setTimeout(() => $('#hint')?.classList.add('is-hidden'), 7000);
 }
 
 async function startGlobe() {
-  if (!hasWebGL()) {
-    $('#globe-fallback').hidden = false;
-    $('#globe-poster')?.remove();
-    return;
-  }
   try {
     const { createGlobe } = await import('./globe.js');
     state.globe = createGlobe($('#globe'), {
@@ -584,24 +586,19 @@ function applyThemeButton() {
 
 /* ---------------- helpers ---------------- */
 
-function softwareRenderer() {
-  try {
-    const gl = document.createElement('canvas').getContext('webgl');
-    const ext = gl?.getExtension('WEBGL_debug_renderer_info');
-    const name = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : '';
-    gl?.getExtension('WEBGL_lose_context')?.loseContext();
-    return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
-  } catch {
-    return false;
-  }
-}
+/* ---------------- helpers ---------------- */
 
-function hasWebGL() {
+function probeWebGL() {
   try {
-    const c = document.createElement('canvas');
-    return !!(c.getContext('webgl2') || c.getContext('webgl'));
+    const canvas = document.createElement('canvas');
+    const gl = canvas.getContext('webgl2') || canvas.getContext('webgl');
+    if (!gl) return { ok: false };
+    const ext = gl.getExtension('WEBGL_debug_renderer_info');
+    const name = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : '';
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
+    return { ok: true, software: /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name) };
   } catch {
-    return false;
+    return { ok: false };
   }
 }
 
