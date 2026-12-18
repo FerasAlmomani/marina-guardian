@@ -2,10 +2,10 @@
 
 > A weather app for the world's water. Marina Guardian is an interactive 3D globe that shows live water quality from USGS monitoring stations, the endangered and threatened species living in 24 estuaries, seas, lakes and rivers, what people can do to help protect them, how to use the water for recreation respectfully, and where each body of water's water comes from. Built by Feras Almomani with Team Space-Bound for the NASA International Space Apps Challenge 2023 (challenge: "What's Up With This Water?"). The project won 3rd place at the Amman, Jordan local event and was selected as a Global Nominee.
 
-- Live app: https://ferasalmomani.github.io/marina-guardian/
-- Source code (MIT): https://github.com/FerasAlmomani/marina-guardian
-- Author: Feras Almomani, https://ferasalmomani.github.io/portfolio/ (GitHub: https://github.com/FerasAlmomani, LinkedIn: https://www.linkedin.com/in/feras-almomani)
-- Challenge: https://www.spaceappschallenge.org/2023/challenges/whats-up-with-this-water/
+- [Live app](https://ferasalmomani.github.io/marina-guardian/): the interactive 3D globe
+- [Source code on GitHub](https://github.com/FerasAlmomani/marina-guardian): MIT licence
+- [Feras Almomani, portfolio](https://ferasalmomani.github.io/portfolio/): author ([GitHub](https://github.com/FerasAlmomani), [LinkedIn](https://www.linkedin.com/in/feras-almomani))
+- [NASA Space Apps 2023 challenge: What's Up With This Water?](https://www.spaceappschallenge.org/2023/challenges/whats-up-with-this-water/)
 
 ## What it does
 
@@ -19,8 +19,8 @@
 
 ## Data
 
-- Locations, species and sources: https://ferasalmomani.github.io/marina-guardian/data/locations.json
-- Global data-source list: https://ferasalmomani.github.io/marina-guardian/data/sources.json
+- [locations.json](https://ferasalmomani.github.io/marina-guardian/data/locations.json): locations, species, reference values and per-item sources
+- [sources.json](https://ferasalmomani.github.io/marina-guardian/data/sources.json): global data-source list
 - Sources: NOAA NERRS System-Wide Monitoring Program and CDMO, USGS Water Services, NOAA Fisheries marine-life viewing guidelines, IUCN Red List, NOAA/USFWS ESA listings, NASA Blue Marble and Black Marble imagery, Wikimedia Commons.
 
 ## Tech
