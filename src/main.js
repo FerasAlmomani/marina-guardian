@@ -2,7 +2,6 @@ import './style.css';
 import { fetchLive, salinityFromConductance } from './usgs.js';
 import { swimIndex } from './swim.js';
 import { formatCoord, formatDistance, getPosition, haversineKm } from './geo.js';
-import { renderAbout } from './about.js';
 
 const BASE = import.meta.env.BASE_URL;
 const $ = (s, el = document) => el.querySelector(s);
@@ -40,6 +39,7 @@ init();
 async function init() {
   applyThemeButton();
   $('#btn-units').textContent = `°${state.units}`;
+  $('#btn-units').setAttribute('aria-label', `°${state.units}: switch temperature units`);
 
   let data;
   try {
@@ -53,29 +53,72 @@ async function init() {
   data.locations.forEach((l) => state.byId.set(l.id, l));
 
   renderList();
-  renderAbout($('#about-body'), data.locations);
+  $('#menu-count').textContent = data.locations.length;
+  $('#btn-list').setAttribute('aria-label', `Show list of ${data.locations.length} waters`);
 
   bindUI();
   const fromHash = decodeURIComponent(location.hash.slice(1));
   if (fromHash && state.byId.has(fromHash)) select(fromHash, { from: 'hash' });
 
-  if (hasWebGL()) {
-    try {
-      // three.js + globe.gl are the heavy part; load them after the UI is usable.
-      const { createGlobe } = await import('./globe.js');
-      state.globe = createGlobe($('#globe'), { locations: state.locations, onSelect: select, theme: state.theme });
-    } catch (e) {
-      console.error(e);
-      $('#globe-fallback').hidden = false;
-    }
-  } else {
-    $('#globe-fallback').hidden = false;
-  }
-  if (state.selected) state.globe?.select(state.selected);
-  document.body.classList.add('globe-ready');
+  // three.js + globe.gl are the heavy part (~580 kB gzip). Load them only after
+  // the page has finished loading and the main thread is idle, so the list,
+  // search and details panel are usable straight away.
+  // Without a GPU (software WebGL), a constantly animating globe would make the
+  // whole page sluggish, so keep the static poster and let people opt in.
+  if (hasWebGL() && softwareRenderer()) {
+    const b = $('#globe-start');
+    b.hidden = false;
+    b.addEventListener('click', () => {
+      b.hidden = true;
+      startGlobe();
+    });
+  } else whenIdle(startGlobe);
 
   if (window.matchMedia('(pointer: coarse)').matches) $('#hint').textContent = 'Drag to rotate · pinch to zoom · tap a red marker';
   setTimeout(() => $('#hint')?.classList.add('is-hidden'), 7000);
+}
+
+async function startGlobe() {
+  if (!hasWebGL()) {
+    $('#globe-fallback').hidden = false;
+    $('#globe-poster')?.remove();
+    return;
+  }
+  try {
+    const { createGlobe } = await import('./globe.js');
+    state.globe = createGlobe($('#globe'), {
+      locations: state.locations,
+      onSelect: select,
+      theme: state.theme,
+      onReady: () => {
+        // Give the textures a couple of frames to upload, then cross-fade from the poster.
+        setTimeout(() => document.body.classList.add('globe-ready'), 250);
+        setTimeout(() => $('#globe-poster')?.remove(), 1600);
+      },
+    });
+    if (state.selected) state.globe.select(state.selected);
+    if (state.user) state.globe.setUser(state.user);
+  } catch (e) {
+    console.error(e);
+    $('#globe-fallback').hidden = false;
+    $('#globe-poster')?.remove();
+  }
+}
+
+// Run fn once: on the first user interaction, or shortly after the page has
+// loaded and the main thread is idle, whichever comes first.
+function whenIdle(fn) {
+  let done = false;
+  const go = () => {
+    if (done) return;
+    done = true;
+    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((t) => window.removeEventListener(t, go));
+    fn();
+  };
+  ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((t) => window.addEventListener(t, go, { once: true, passive: true }));
+  const later = () => setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(go, { timeout: 2000 }) : go()), 1500);
+  if (document.readyState === 'complete') later();
+  else window.addEventListener('load', later, { once: true });
 }
 
 /* ---------------- List & filters ---------------- */
@@ -308,7 +351,7 @@ function sourceBadge(val) {
 
 function speciesCard(s) {
   const img = s.image
-    ? `<a class="sp-img" href="${esc(s.imageCredit || s.wikiUrl || '#')}" target="_blank" rel="noopener" title="Photo: Wikimedia Commons (open for author &amp; licence)"><img src="${esc(s.image)}" alt="${esc(s.common)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></a>`
+    ? `<a class="sp-img" href="${esc(s.imageCredit || s.wikiUrl || '#')}" target="_blank" rel="noopener" title="Photo: Wikimedia Commons (open for author &amp; licence)"><img src="${esc(s.image)}" alt="${esc(s.common)}" width="92" height="92" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></a>`
     : `<div class="sp-img sp-img-empty" aria-hidden="true">${icon('fish')}</div>`;
   return `<li class="sp">
     ${img}
@@ -485,6 +528,7 @@ function bindUI() {
     state.units = state.units === 'C' ? 'F' : 'C';
     localStorage.setItem('mg-units', state.units);
     $('#btn-units').textContent = `°${state.units}`;
+    $('#btn-units').setAttribute('aria-label', `°${state.units}: switch temperature units`);
     if (state.selected) {
       const r = state.lastRender;
       if (r && r.loc === state.selected) renderPanel(r.loc, r.live, r.liveState);
@@ -495,11 +539,13 @@ function bindUI() {
   about.addEventListener('click', (e) => {
     if (e.target === about) about.close();
   });
+  $('#sheet-backdrop').addEventListener('click', closeSidebarMobile);
   $('#btn-list').addEventListener('click', () => {
     document.body.classList.contains('show-sidebar') ? closeSidebarMobile() : openSidebarMobile();
   });
 
   document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && document.body.classList.contains('show-sidebar')) return closeSidebarMobile();
     if (e.key === 'Escape' && !about.open && state.selected && document.activeElement?.id !== 'search') closePanel();
     if (e.key === '/' && document.activeElement?.tagName !== 'INPUT') {
       e.preventDefault();
@@ -520,10 +566,14 @@ function bindUI() {
 function openSidebarMobile() {
   document.body.classList.add('show-sidebar');
   $('#btn-list').setAttribute('aria-expanded', 'true');
+  $('#btn-list').setAttribute('aria-label', `Hide list of ${state.locations.length} waters`);
+  $('#sheet-backdrop').hidden = false;
 }
 function closeSidebarMobile() {
   document.body.classList.remove('show-sidebar');
   $('#btn-list').setAttribute('aria-expanded', 'false');
+  $('#btn-list').setAttribute('aria-label', `Show list of ${state.locations.length} waters`);
+  $('#sheet-backdrop').hidden = true;
 }
 
 function applyThemeButton() {
@@ -533,6 +583,18 @@ function applyThemeButton() {
 }
 
 /* ---------------- helpers ---------------- */
+
+function softwareRenderer() {
+  try {
+    const gl = document.createElement('canvas').getContext('webgl');
+    const ext = gl?.getExtension('WEBGL_debug_renderer_info');
+    const name = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : '';
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
+    return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
+  } catch {
+    return false;
+  }
+}
 
 function hasWebGL() {
   try {

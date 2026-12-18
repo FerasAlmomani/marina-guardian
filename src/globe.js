@@ -3,23 +3,25 @@ import { Color, TextureLoader } from 'three';
 
 const BASE = import.meta.env.BASE_URL;
 const TEX = {
-  night: `${BASE}textures/earth-night.jpg`,
-  day: `${BASE}textures/earth-blue-marble.jpg`,
-  bump: `${BASE}textures/earth-topology.png`,
-  water: `${BASE}textures/earth-water.png`,
-  sky: `${BASE}textures/night-sky.jpg`,
+  night: `${BASE}textures/earth-night.webp`,
+  day: `${BASE}textures/earth-blue-marble.webp`,
+  bump: `${BASE}textures/earth-topology.webp`,
+  water: `${BASE}textures/earth-water.webp`,
+  sky: `${BASE}textures/night-sky.webp`,
 };
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-export function createGlobe(el, { locations, onSelect, theme }) {
-  const globe = new Globe(el, { animateIn: !reducedMotion })
+export function createGlobe(el, { locations, onSelect, theme, onReady }) {
+  // No intro animation: the globe fades in over a matching static poster.
+  const globe = new Globe(el, { animateIn: false })
     .width(el.clientWidth)
     .height(el.clientHeight)
     .globeImageUrl(theme === 'light' ? TEX.day : TEX.night)
     .bumpImageUrl(TEX.bump)
     .backgroundImageUrl(theme === 'light' ? null : TEX.sky)
     .backgroundColor('rgba(0,0,0,0)')
+    .onGlobeReady(() => onReady?.())
     .showAtmosphere(true)
     .atmosphereColor(theme === 'light' ? '#8fd3ff' : '#3b9dff')
     .atmosphereAltitude(0.22)

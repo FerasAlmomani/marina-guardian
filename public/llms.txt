@@ -1,0 +1,28 @@
+# Marina Guardian
+
+> A weather app for the world's water. Marina Guardian is an interactive 3D globe that shows live water quality from USGS monitoring stations, the endangered and threatened species living in 24 estuaries, seas, lakes and rivers, what people can do to help protect them, how to use the water for recreation respectfully, and where each body of water's water comes from. Built by Feras Almomani with Team Space-Bound for the NASA International Space Apps Challenge 2023 (challenge: "What's Up With This Water?"). The project won 3rd place at the Amman, Jordan local event and was selected as a Global Nominee.
+
+- Live app: https://ferasalmomani.github.io/marina-guardian/
+- Source code (MIT): https://github.com/FerasAlmomani/marina-guardian
+- Author: Feras Almomani, https://ferasalmomani.github.io/portfolio/ (GitHub: https://github.com/FerasAlmomani, LinkedIn: https://www.linkedin.com/in/feras-almomani)
+- Challenge: https://www.spaceappschallenge.org/2023/challenges/whats-up-with-this-water/
+
+## What it does
+
+- 3D globe (three.js and globe.gl) with red markers on 24 bodies of water, 11 of them NOAA National Estuarine Research Reserves (Chesapeake Bay, Jug Bay, North Carolina, North Inlet–Winyah Bay, Apalachicola, Rookery Bay, Elkhorn Slough, San Francisco Bay, Padilla Bay, Kachemak Bay, Jobos Bay). Global sites include the Gulf of Aqaba, the Dead Sea, the Great Barrier Reef, the Mediterranean, the Amazon, Lake Baikal, the Upper Gulf of California, the Mekong, the Ganges, the Galápagos, the Baltic and the Yangtze.
+- Weather-style card for each water: temperature, a 0–10 swim index, dissolved oxygen, salinity, pH and turbidity, each labelled LIVE or REFERENCE.
+- Live data for 10 US waters from the USGS Water Services Instantaneous Values API, fetched in the browser with no key. Readings older than 72 hours are ignored.
+- Endangered species with IUCN Red List and US ESA status, photos from Wikimedia Commons, and concrete ways to help.
+- Responsible-recreation tips based on NOAA's marine-life viewing guidelines.
+- An animated "where your water comes from" path for each place (for example, the Gulf Stream for North Carolina).
+- Near-me geolocation, search by water or species, dark and light modes, a mobile layout and accessibility support.
+
+## Data
+
+- Locations, species and sources: https://ferasalmomani.github.io/marina-guardian/data/locations.json
+- Global data-source list: https://ferasalmomani.github.io/marina-guardian/data/sources.json
+- Sources: NOAA NERRS System-Wide Monitoring Program and CDMO, USGS Water Services, NOAA Fisheries marine-life viewing guidelines, IUCN Red List, NOAA/USFWS ESA listings, NASA Blue Marble and Black Marble imagery, Wikimedia Commons.
+
+## Tech
+
+Static site: Vite, vanilla JavaScript ES modules, three.js, globe.gl. Deployed to GitHub Pages with GitHub Actions. No back end, tracking or API keys.

@@ -8,7 +8,7 @@
 
 ## The story
 
-Marina Guardian started at the **2023 NASA International Space Apps Challenge**. **Team Space-Bound** built it at the **Amman, Jordan** local event for the challenge [*What's Up With This Water?*](https://www.spaceappschallenge.org/2023/challenges/whats-up-with-this-water/), and the project was selected as a **Global Nominee**.
+Marina Guardian started at the **2023 NASA International Space Apps Challenge**. **Team Space-Bound** built it at the **Amman, Jordan** local event for the challenge [*What's Up With This Water?*](https://www.spaceappschallenge.org/2023/challenges/whats-up-with-this-water/). It took **3rd place in Amman** and was then selected as a **Global Nominee**.
 
 The challenge:
 
@@ -54,6 +54,14 @@ USGS stations used for live data (all verified to return current values):
 
 The **swim index** is a transparent weighted score: temperature comfort 35%, dissolved oxygen 25%, clarity 25% and pH 15%, renormalised over whichever values are available. It does **not** measure bacteria, algal toxins or currents, so always check local advisories.
 
+## Performance, SEO and accessibility
+
+- Lighthouse (local production build): **97 performance on mobile, 100 on desktop**, and 100 for accessibility, best practices and SEO.
+- The app shell, list, search and details panel ship as about 10 kB of gzipped JS with the CSS inlined. The globe (three.js and globe.gl, about 580 kB gzipped) is loaded on the first interaction or once the page is idle, and fades in over a matching pre-rendered WebP poster, so the first paint is instant.
+- On machines without a GPU (software WebGL), the static poster stays and a "Start the 3D globe" button lets people opt in instead of burning CPU.
+- Globe textures are WebP (about 1.1 MB in total, down from 3.5 MB). Species photos are lazy-loaded with explicit dimensions.
+- The About text and a crawlable summary of every location are pre-rendered into `index.html` at build time, with a `<noscript>` fallback. The page also includes JSON-LD (`SoftwareApplication` and `SoftwareSourceCode`), Open Graph and Twitter cards, a canonical URL, a sitemap, and an [`llms.txt`](https://ferasalmomani.github.io/marina-guardian/llms.txt).
+
 ## Data sources
 
 - NOAA [National Estuarine Research Reserve System](https://coast.noaa.gov/nerrs/): System-Wide Monitoring Program (SWMP)
@@ -89,9 +97,11 @@ src/main.js              list, search, filters, detail panel, near-me
 src/globe.js             3D globe (markers, rings, animated water paths)
 src/usgs.js              USGS live data client + PSS-78 salinity
 src/swim.js              swim index
-src/about.js             about dialog
+src/content.js           About text + crawlable summary, pre-rendered at build time
 public/data/*.json       locations, species, sources
-public/textures/         globe textures
+public/textures/         globe textures (WebP)
+public/posters/          pre-rendered globe posters shown before WebGL starts
+public/llms.txt          plain-language summary for LLM crawlers
 scripts/resolve-images.mjs
 ```
 
